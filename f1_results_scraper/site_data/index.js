@@ -78,8 +78,8 @@ window.__F1_MANIFEST__={
     1951,
     1950
   ],
-  "total_tables": 10866,
-  "total_pages": 10866,
+  "total_tables": 10873,
+  "total_pages": 10873,
   "failures": 0,
   "year_counts": {
     "1950": {
@@ -843,10 +843,10 @@ window.__F1_MANIFEST__={
       }
     },
     "2026": {
-      "tables": 218,
-      "pages": 218,
+      "tables": 225,
+      "pages": 225,
       "sections": {
-        "races": 176,
+        "races": 183,
         "drivers": 26,
         "teams": 12,
         "awards": 4
