@@ -724,6 +724,38 @@ window.__F1_YEAR_DATA__=[
             "background": ""
           }
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Winner": "Max Verstappen",
+        "": "",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Winner__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iSWNvblZlY3Rvci1tb2R1bGVfbGdfX2RNd0lhIiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkNoZXZyb24gRHJvcGRvd248L3RpdGxlPjxwYXRoIGQ9Im0xOCA5LjQtNiA2LTYtNkw3LjQgOGw0LjYgNC42TDE2LjYgOHoiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9wYXRoPjwvc3ZnPg==",
+            "alt": "Chevron Dropdown",
+            "srcset": "",
+            "background": ""
+          }
+        ]
       }
     ],
     "notes": []
@@ -1275,6 +1307,30 @@ window.__F1_YEAR_DATA__=[
             "alt": "",
             "srcset": "",
             "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Winner": "Max Verstappen",
+        "Time": "1:27.335",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Winner__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
           }
         ]
       }
@@ -1832,26 +1888,26 @@ window.__F1_YEAR_DATA__=[
         ]
       },
       {
-        "Grand Prix": "Qatar",
-        "Winner": "Racing Bulls",
-        "Time": "1.91s",
+        "Grand Prix": "Abu Dhabi",
+        "Winner": "Williams",
+        "Time": "1.95s",
         "Grand Prix__links": [
-          "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
         ],
         "Grand Prix__images": [
           {
-            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6U3A6KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
-            "alt": "Flag of Qatar",
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
         ],
         "Winner__images": [
           {
-            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullslogowhite.webp",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
             "alt": "",
             "srcset": "",
-            "background": "background-color:#6692ff"
+            "background": "background-color:#1868db"
           }
         ]
       }
@@ -2407,6 +2463,30 @@ window.__F1_YEAR_DATA__=[
             "background": "background-color:#27f4d2"
           }
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Winner": "Isack Hadjar",
+        "Time": "1:23.956",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Winner__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/isahad01/2026redbullracingisahad01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
       }
     ],
     "notes": []
@@ -2437,7 +2517,7 @@ window.__F1_YEAR_DATA__=[
         "Driver": "Kimi Antonelli",
         "Nationality": "ITA",
         "Team": "Mercedes",
-        "Pts.": "427",
+        "Pts.": "442",
         "Driver__links": [
           "https://www.formula1.com/en/results/2026/drivers/ANDANT01/kimi-antonelli"
         ],
@@ -2466,7 +2546,7 @@ window.__F1_YEAR_DATA__=[
         "Driver": "Max Verstappen",
         "Nationality": "NED",
         "Team": "Red Bull Racing",
-        "Pts.": "316",
+        "Pts.": "341",
         "Driver__links": [
           "https://www.formula1.com/en/results/2026/drivers/MAXVER01/max-verstappen"
         ],
@@ -2495,7 +2575,7 @@ window.__F1_YEAR_DATA__=[
         "Driver": "George Russell",
         "Nationality": "GBR",
         "Team": "Mercedes",
-        "Pts.": "282",
+        "Pts.": "294",
         "Driver__links": [
           "https://www.formula1.com/en/results/2026/drivers/GEORUS01/george-russell"
         ],
@@ -2521,39 +2601,10 @@ window.__F1_YEAR_DATA__=[
       },
       {
         "Pos.": "4",
-        "Driver": "Lewis Hamilton",
-        "Nationality": "GBR",
-        "Team": "Ferrari",
-        "Pts.": "275",
-        "Driver__links": [
-          "https://www.formula1.com/en/results/2026/drivers/LEWHAM01/lewis-hamilton"
-        ],
-        "Driver__images": [
-          {
-            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
-            "alt": "",
-            "srcset": "",
-            "background": "background-color:#e8002d"
-          }
-        ],
-        "Team__links": [
-          "https://www.formula1.com/en/results/2026/team/Ferrari"
-        ],
-        "Team__images": [
-          {
-            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
-            "alt": "",
-            "srcset": "",
-            "background": "background-color:#e8002d"
-          }
-        ]
-      },
-      {
-        "Pos.": "5",
         "Driver": "Lando Norris",
         "Nationality": "GBR",
         "Team": "McLaren",
-        "Pts.": "274",
+        "Pts.": "284",
         "Driver__links": [
           "https://www.formula1.com/en/results/2026/drivers/LANNOR01/lando-norris"
         ],
@@ -2578,11 +2629,40 @@ window.__F1_YEAR_DATA__=[
         ]
       },
       {
+        "Pos.": "5",
+        "Driver": "Lewis Hamilton",
+        "Nationality": "GBR",
+        "Team": "Ferrari",
+        "Pts.": "283",
+        "Driver__links": [
+          "https://www.formula1.com/en/results/2026/drivers/LEWHAM01/lewis-hamilton"
+        ],
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Ferrari"
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
         "Pos.": "6",
         "Driver": "Charles Leclerc",
         "Nationality": "MON",
         "Team": "Ferrari",
-        "Pts.": "256",
+        "Pts.": "262",
         "Driver__links": [
           "https://www.formula1.com/en/results/2026/drivers/CHALEC01/charles-leclerc"
         ],
@@ -2611,7 +2691,7 @@ window.__F1_YEAR_DATA__=[
         "Driver": "Oscar Piastri",
         "Nationality": "AUS",
         "Team": "McLaren",
-        "Pts.": "182",
+        "Pts.": "200",
         "Driver__links": [
           "https://www.formula1.com/en/results/2026/drivers/OSCPIA01/oscar-piastri"
         ],
@@ -2640,7 +2720,7 @@ window.__F1_YEAR_DATA__=[
         "Driver": "Isack Hadjar",
         "Nationality": "FRA",
         "Team": "Red Bull Racing",
-        "Pts.": "126",
+        "Pts.": "130",
         "Driver__links": [
           "https://www.formula1.com/en/results/2026/drivers/ISAHAD01/isack-hadjar"
         ],
@@ -2698,7 +2778,7 @@ window.__F1_YEAR_DATA__=[
         "Driver": "Pierre Gasly",
         "Nationality": "FRA",
         "Team": "Alpine",
-        "Pts.": "52",
+        "Pts.": "54",
         "Driver__links": [
           "https://www.formula1.com/en/results/2026/drivers/PIEGAS01/pierre-gasly"
         ],
@@ -2785,7 +2865,7 @@ window.__F1_YEAR_DATA__=[
         "Driver": "Oliver Bearman",
         "Nationality": "GBR",
         "Team": "Haas F1 Team",
-        "Pts.": "23",
+        "Pts.": "24",
         "Driver__links": [
           "https://www.formula1.com/en/results/2026/drivers/OLIBEA01/oliver-bearman"
         ],
@@ -3646,6 +3726,27 @@ window.__F1_YEAR_DATA__=[
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Atlassian-Williams-Mercedes"
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Williams",
+        "Race Pos.": "17",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Atlassian-Williams-Mercedes"
+        ]
       }
     ],
     "notes": []
@@ -4129,6 +4230,27 @@ window.__F1_YEAR_DATA__=[
           {
             "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6U286KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlNvOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
             "alt": "Flag of Qatar",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Mercedes"
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Mercedes",
+        "Race Pos.": "3",
+        "Pts.": "15",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
@@ -4626,6 +4748,27 @@ window.__F1_YEAR_DATA__=[
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Racing-Bulls-Red-Bull-Ford"
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Racing Bulls",
+        "Race Pos.": "DNF",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Racing-Bulls-Red-Bull-Ford"
+        ]
       }
     ],
     "notes": []
@@ -5116,6 +5259,27 @@ window.__F1_YEAR_DATA__=[
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Atlassian-Williams-Mercedes"
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Williams",
+        "Race Pos.": "14",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Atlassian-Williams-Mercedes"
+        ]
       }
     ],
     "notes": []
@@ -5599,6 +5763,27 @@ window.__F1_YEAR_DATA__=[
           {
             "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6U286KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlNvOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
             "alt": "Flag of Qatar",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Ferrari"
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Ferrari",
+        "Race Pos.": "7",
+        "Pts.": "6",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
@@ -6502,6 +6687,27 @@ window.__F1_YEAR_DATA__=[
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Aston-Martin-Aramco-Honda"
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Aston Martin",
+        "Race Pos.": "16",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Aston-Martin-Aramco-Honda"
+        ]
       }
     ],
     "notes": []
@@ -6985,6 +7191,27 @@ window.__F1_YEAR_DATA__=[
           {
             "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6U286KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlNvOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
             "alt": "Flag of Qatar",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Alpine-Mercedes"
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Alpine",
+        "Race Pos.": "11",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
@@ -7482,6 +7709,27 @@ window.__F1_YEAR_DATA__=[
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Audi"
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Audi",
+        "Race Pos.": "DNF",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Audi"
+        ]
       }
     ],
     "notes": []
@@ -7972,6 +8220,27 @@ window.__F1_YEAR_DATA__=[
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Mercedes"
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Mercedes",
+        "Race Pos.": "4",
+        "Pts.": "12",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Mercedes"
+        ]
       }
     ],
     "notes": []
@@ -8392,6 +8661,27 @@ window.__F1_YEAR_DATA__=[
           {
             "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6U2w6KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlNsOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
             "alt": "Flag of Qatar",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Red-Bull-Racing-Red-Bull-Ford"
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Red Bull Racing",
+        "Race Pos.": "8",
+        "Pts.": "4",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U206KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNtOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
@@ -8889,6 +9179,27 @@ window.__F1_YEAR_DATA__=[
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/McLaren-Mercedes"
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "McLaren",
+        "Race Pos.": "5",
+        "Pts.": "10",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/McLaren-Mercedes"
+        ]
       }
     ],
     "notes": []
@@ -9372,6 +9683,27 @@ window.__F1_YEAR_DATA__=[
           {
             "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6U286KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlNvOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
             "alt": "Flag of Qatar",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Aston-Martin-Aramco-Honda"
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Aston Martin",
+        "Race Pos.": "18",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
@@ -9869,6 +10201,27 @@ window.__F1_YEAR_DATA__=[
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Ferrari"
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Ferrari",
+        "Race Pos.": "6",
+        "Pts.": "8",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Ferrari"
+        ]
       }
     ],
     "notes": []
@@ -10352,6 +10705,27 @@ window.__F1_YEAR_DATA__=[
           {
             "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6U286KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlNvOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
             "alt": "Flag of Qatar",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Racing-Bulls-Red-Bull-Ford"
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Racing Bulls",
+        "Race Pos.": "13",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
@@ -10849,6 +11223,27 @@ window.__F1_YEAR_DATA__=[
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Red-Bull-Racing-Red-Bull-Ford"
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Red Bull Racing",
+        "Race Pos.": "1",
+        "Pts.": "25",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Red-Bull-Racing-Red-Bull-Ford"
+        ]
       }
     ],
     "notes": []
@@ -11332,6 +11727,27 @@ window.__F1_YEAR_DATA__=[
           {
             "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6U286KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlNvOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
             "alt": "Flag of Qatar",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Audi"
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Audi",
+        "Race Pos.": "12",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
@@ -11829,6 +12245,27 @@ window.__F1_YEAR_DATA__=[
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Haas-Ferrari"
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Haas F1 Team",
+        "Race Pos.": "10",
+        "Pts.": "1",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Haas-Ferrari"
+        ]
       }
     ],
     "notes": []
@@ -12312,6 +12749,27 @@ window.__F1_YEAR_DATA__=[
           {
             "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6U286KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlNvOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
             "alt": "Flag of Qatar",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/McLaren-Mercedes"
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "McLaren",
+        "Race Pos.": "2",
+        "Pts.": "18",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
@@ -12809,6 +13267,27 @@ window.__F1_YEAR_DATA__=[
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Alpine-Mercedes"
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Alpine",
+        "Race Pos.": "9",
+        "Pts.": "2",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Alpine-Mercedes"
+        ]
       }
     ],
     "notes": []
@@ -12893,6 +13372,27 @@ window.__F1_YEAR_DATA__=[
           {
             "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6UzU6KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlM1OiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
             "alt": "Flag of Qatar",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Haas-Ferrari"
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Haas F1 Team",
+        "Race Pos.": "15",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6UzY6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlM2OiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
@@ -13439,6 +13939,27 @@ window.__F1_YEAR_DATA__=[
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Cadillac-Ferrari"
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Cadillac",
+        "Race Pos.": "19",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Cadillac-Ferrari"
+        ]
       }
     ],
     "notes": []
@@ -13922,6 +14443,27 @@ window.__F1_YEAR_DATA__=[
           {
             "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6U286KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlNvOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
             "alt": "Flag of Qatar",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Team__links": [
+          "https://www.formula1.com/en/results/2026/team/Cadillac-Ferrari"
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Team": "Cadillac",
+        "Race Pos.": "DNF",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
@@ -14813,6 +15355,41 @@ window.__F1_YEAR_DATA__=[
             "alt": "",
             "srcset": "",
             "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Winner": "Max Verstappen",
+        "Team": "Red Bull Racing",
+        "Laps": "58",
+        "Time": "1:27:36.635",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ],
+        "Winner__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
           }
         ]
       }
@@ -104473,7 +105050,7 @@ window.__F1_YEAR_DATA__=[
     ],
     "notes": [
       "Note - Piastri penalised for causing a collision, with a 10-second time penalty applied post-race. Colapinto penalised for failing to slow under yellow flags, with a 10-second time penalty applied post-race. Gasly penalised for failing to slow under yellow flags, with a stop and go penalty applied post-race.",
-      "E. Ocon was replaced by R. Hirakawa after the 2nd free practice session. * Substitute, third driver"
+      "E. Ocon was replaced by R. Hirakawa after the second free practice session. * Substitute, third driver"
     ]
   },
   {
@@ -119681,6 +120258,3824 @@ window.__F1_YEAR_DATA__=[
     "driver": null,
     "team": null,
     "award": null,
+    "session": "fastest-laps",
+    "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/fastest-laps",
+    "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - FASTEST LAPS",
+    "event_date": "04 - 06 Dec 2026",
+    "circuit": "Yas Marina Circuit, Yas Marina",
+    "table_index": 0,
+    "columns": [
+      "Pos.",
+      "No.",
+      "Driver",
+      "Team",
+      "Lap",
+      "Time of Day",
+      "Time",
+      "Avg. Speed"
+    ],
+    "rows": [
+      {
+        "Pos.": "1",
+        "No.": "3",
+        "Driver": "Max Verstappen",
+        "Team": "Red Bull Racing",
+        "Lap": "36",
+        "Time of Day": "17:58:22",
+        "Time": "1:27.335",
+        "Avg. Speed": "217.685",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Pos.": "2",
+        "No.": "44",
+        "Driver": "Lewis Hamilton",
+        "Team": "Ferrari",
+        "Lap": "44",
+        "Time of Day": "18:10:44",
+        "Time": "1:27.508",
+        "Avg. Speed": "217.255",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Pos.": "3",
+        "No.": "63",
+        "Driver": "George Russell",
+        "Team": "Mercedes",
+        "Lap": "40",
+        "Time of Day": "18:04:38",
+        "Time": "1:27.850",
+        "Avg. Speed": "216.409",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/georus01/2026mercedesgeorus01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Pos.": "4",
+        "No.": "1",
+        "Driver": "Lando Norris",
+        "Team": "McLaren",
+        "Lap": "33",
+        "Time of Day": "17:53:48",
+        "Time": "1:27.949",
+        "Avg. Speed": "216.166",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/lannor01/2026mclarenlannor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ]
+      },
+      {
+        "Pos.": "5",
+        "No.": "16",
+        "Driver": "Charles Leclerc",
+        "Team": "Ferrari",
+        "Lap": "45",
+        "Time of Day": "18:12:10",
+        "Time": "1:27.970",
+        "Avg. Speed": "216.114",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Pos.": "6",
+        "No.": "81",
+        "Driver": "Oscar Piastri",
+        "Team": "McLaren",
+        "Lap": "37",
+        "Time of Day": "17:59:43",
+        "Time": "1:28.070",
+        "Avg. Speed": "215.869",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/oscpia01/2026mclarenoscpia01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ]
+      },
+      {
+        "Pos.": "7",
+        "No.": "6",
+        "Driver": "Isack Hadjar",
+        "Team": "Red Bull Racing",
+        "Lap": "40",
+        "Time of Day": "18:04:57",
+        "Time": "1:28.109",
+        "Avg. Speed": "215.773",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/isahad01/2026redbullracingisahad01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Pos.": "8",
+        "No.": "12",
+        "Driver": "Kimi Antonelli",
+        "Team": "Mercedes",
+        "Lap": "46",
+        "Time of Day": "18:13:26",
+        "Time": "1:28.226",
+        "Avg. Speed": "215.487",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Pos.": "9",
+        "No.": "23",
+        "Driver": "Alexander Albon",
+        "Team": "Williams",
+        "Lap": "46",
+        "Time of Day": "18:13:42",
+        "Time": "1:28.532",
+        "Avg. Speed": "214.742",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/alealb01/2026williamsalealb01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      },
+      {
+        "Pos.": "10",
+        "No.": "43",
+        "Driver": "Franco Colapinto",
+        "Team": "Alpine",
+        "Lap": "39",
+        "Time of Day": "18:04:19",
+        "Time": "1:28.587",
+        "Avg. Speed": "214.609",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/fracol01/2026alpinefracol01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ]
+      },
+      {
+        "Pos.": "11",
+        "No.": "51",
+        "Driver": "Rafael Camara",
+        "Team": "Haas F1 Team",
+        "Lap": "46",
+        "Time of Day": "18:13:43",
+        "Time": "1:28.799",
+        "Avg. Speed": "214.097",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/rafcam01/2026haasf1teamrafcam01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Pos.": "12",
+        "No.": "27",
+        "Driver": "Nico Hulkenberg",
+        "Team": "Audi",
+        "Lap": "43",
+        "Time of Day": "18:10:13",
+        "Time": "1:28.816",
+        "Avg. Speed": "214.056",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/nichul01/2026audinichul01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Pos.": "13",
+        "No.": "87",
+        "Driver": "Oliver Bearman",
+        "Team": "Haas F1 Team",
+        "Lap": "47",
+        "Time of Day": "18:16:08",
+        "Time": "1:28.953",
+        "Avg. Speed": "213.726",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/olibea01/2026haasf1teamolibea01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Pos.": "14",
+        "No.": "14",
+        "Driver": "Fernando Alonso",
+        "Team": "Aston Martin",
+        "Lap": "39",
+        "Time of Day": "18:04:28",
+        "Time": "1:29.172",
+        "Avg. Speed": "213.201",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/feralo01/2026astonmartinferalo01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      },
+      {
+        "Pos.": "15",
+        "No.": "55",
+        "Driver": "Carlos Sainz",
+        "Team": "Williams",
+        "Lap": "49",
+        "Time of Day": "18:18:00",
+        "Time": "1:29.357",
+        "Avg. Speed": "212.760",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/carsai01/2026williamscarsai01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      },
+      {
+        "Pos.": "16",
+        "No.": "18",
+        "Driver": "Lance Stroll",
+        "Team": "Aston Martin",
+        "Lap": "42",
+        "Time of Day": "18:07:51",
+        "Time": "1:29.479",
+        "Avg. Speed": "212.469",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/lanstr01/2026astonmartinlanstr01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      },
+      {
+        "Pos.": "17",
+        "No.": "30",
+        "Driver": "Liam Lawson",
+        "Team": "Racing Bulls",
+        "Lap": "24",
+        "Time of Day": "17:40:49",
+        "Time": "1:29.659",
+        "Avg. Speed": "212.043",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/racingbulls/lialaw01/2026racingbullslialaw01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ]
+      },
+      {
+        "Pos.": "18",
+        "No.": "5",
+        "Driver": "Gabriel Bortoleto",
+        "Team": "Audi",
+        "Lap": "35",
+        "Time of Day": "17:57:48",
+        "Time": "1:29.754",
+        "Avg. Speed": "211.818",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/gabbor01/2026audigabbor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Pos.": "19",
+        "No.": "10",
+        "Driver": "Pierre Gasly",
+        "Team": "Alpine",
+        "Lap": "18",
+        "Time of Day": "17:31:37",
+        "Time": "1:30.027",
+        "Avg. Speed": "211.176",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/piegas01/2026alpinepiegas01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ]
+      },
+      {
+        "Pos.": "20",
+        "No.": "11",
+        "Driver": "Sergio Perez",
+        "Team": "Cadillac",
+        "Lap": "40",
+        "Time of Day": "18:05:27",
+        "Time": "1:30.157",
+        "Avg. Speed": "210.872",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/serper01/2026cadillacserper01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ]
+      },
+      {
+        "Pos.": "21",
+        "No.": "77",
+        "Driver": "Valtteri Bottas",
+        "Team": "Cadillac",
+        "Lap": "4",
+        "Time of Day": "17:10:12",
+        "Time": "1:31.568",
+        "Avg. Speed": "207.622",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/valbot01/2026cadillacvalbot01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  {
+    "year": 2026,
+    "section": "races",
+    "race": {
+      "race_id": "1302",
+      "slug": "abu-dhabi",
+      "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+    },
+    "driver": null,
+    "team": null,
+    "award": null,
+    "session": "pit-stop-summary",
+    "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/pit-stop-summary",
+    "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - PIT STOP SUMMARY",
+    "event_date": "04 - 06 Dec 2026",
+    "circuit": "Yas Marina Circuit, Yas Marina",
+    "table_index": 0,
+    "columns": [
+      "Stops",
+      "No.",
+      "Driver",
+      "Team",
+      "Lap",
+      "Time of Day",
+      "Time",
+      "Total"
+    ],
+    "rows": [
+      {
+        "Stops": "1",
+        "No.": "3",
+        "Driver": "Max Verstappen",
+        "Team": "Red Bull Racing",
+        "Lap": "14",
+        "Time of Day": "17:24:47",
+        "Time": "21.464",
+        "Total": "21.464",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "43",
+        "Driver": "Franco Colapinto",
+        "Team": "Alpine",
+        "Lap": "14",
+        "Time of Day": "17:25:28",
+        "Time": "22.062",
+        "Total": "22.062",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/fracol01/2026alpinefracol01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "12",
+        "Driver": "Kimi Antonelli",
+        "Team": "Mercedes",
+        "Lap": "15",
+        "Time of Day": "17:26:15",
+        "Time": "22.886",
+        "Total": "22.886",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "6",
+        "Driver": "Isack Hadjar",
+        "Team": "Red Bull Racing",
+        "Lap": "15",
+        "Time of Day": "17:26:19",
+        "Time": "22.132",
+        "Total": "22.132",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/isahad01/2026redbullracingisahad01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "5",
+        "Driver": "Gabriel Bortoleto",
+        "Team": "Audi",
+        "Lap": "15",
+        "Time of Day": "17:26:45",
+        "Time": "22.202",
+        "Total": "22.202",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/gabbor01/2026audigabbor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "23",
+        "Driver": "Alexander Albon",
+        "Team": "Williams",
+        "Lap": "15",
+        "Time of Day": "17:26:58",
+        "Time": "20.983",
+        "Total": "20.983",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/alealb01/2026williamsalealb01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "14",
+        "Driver": "Fernando Alonso",
+        "Team": "Aston Martin",
+        "Lap": "15",
+        "Time of Day": "17:27:01",
+        "Time": "21.635",
+        "Total": "21.635",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/feralo01/2026astonmartinferalo01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "44",
+        "Driver": "Lewis Hamilton",
+        "Team": "Ferrari",
+        "Lap": "16",
+        "Time of Day": "17:27:55",
+        "Time": "21.397",
+        "Total": "21.397",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "10",
+        "Driver": "Pierre Gasly",
+        "Team": "Alpine",
+        "Lap": "16",
+        "Time of Day": "17:28:09",
+        "Time": "27.970",
+        "Total": "27.970",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/piegas01/2026alpinepiegas01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "11",
+        "Driver": "Sergio Perez",
+        "Team": "Cadillac",
+        "Lap": "16",
+        "Time of Day": "17:28:59",
+        "Time": "22.293",
+        "Total": "22.293",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/serper01/2026cadillacserper01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "55",
+        "Driver": "Carlos Sainz",
+        "Team": "Williams",
+        "Lap": "18",
+        "Time of Day": "17:31:27",
+        "Time": "23.798",
+        "Total": "23.798",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/carsai01/2026williamscarsai01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "63",
+        "Driver": "George Russell",
+        "Team": "Mercedes",
+        "Lap": "19",
+        "Time of Day": "17:32:20",
+        "Time": "21.135",
+        "Total": "21.135",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/georus01/2026mercedesgeorus01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "27",
+        "Driver": "Nico Hulkenberg",
+        "Team": "Audi",
+        "Lap": "20",
+        "Time of Day": "17:34:24",
+        "Time": "21.613",
+        "Total": "21.613",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/nichul01/2026audinichul01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "16",
+        "Driver": "Charles Leclerc",
+        "Team": "Ferrari",
+        "Lap": "21",
+        "Time of Day": "17:35:34",
+        "Time": "21.967",
+        "Total": "21.967",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "87",
+        "Driver": "Oliver Bearman",
+        "Team": "Haas F1 Team",
+        "Lap": "21",
+        "Time of Day": "17:35:51",
+        "Time": "23.306",
+        "Total": "23.306",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/olibea01/2026haasf1teamolibea01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "30",
+        "Driver": "Liam Lawson",
+        "Team": "Racing Bulls",
+        "Lap": "22",
+        "Time of Day": "17:37:27",
+        "Time": "21.625",
+        "Total": "21.625",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/racingbulls/lialaw01/2026racingbullslialaw01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "18",
+        "Driver": "Lance Stroll",
+        "Team": "Aston Martin",
+        "Lap": "23",
+        "Time of Day": "17:39:20",
+        "Time": "27.294",
+        "Total": "27.294",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/lanstr01/2026astonmartinlanstr01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "51",
+        "Driver": "Rafael Camara",
+        "Team": "Haas F1 Team",
+        "Lap": "24",
+        "Time of Day": "17:40:52",
+        "Time": "22.316",
+        "Total": "22.316",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/rafcam01/2026haasf1teamrafcam01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "5",
+        "Driver": "Gabriel Bortoleto",
+        "Team": "Audi",
+        "Lap": "30",
+        "Time of Day": "17:49:55",
+        "Time": "22.708",
+        "Total": "44.910",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/gabbor01/2026audigabbor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "1",
+        "Driver": "Lando Norris",
+        "Team": "McLaren",
+        "Lap": "31",
+        "Time of Day": "17:50:29",
+        "Time": "21.162",
+        "Total": "21.162",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/lannor01/2026mclarenlannor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "12",
+        "Driver": "Kimi Antonelli",
+        "Team": "Mercedes",
+        "Lap": "31",
+        "Time of Day": "17:50:31",
+        "Time": "21.266",
+        "Total": "44.152",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "63",
+        "Driver": "George Russell",
+        "Team": "Mercedes",
+        "Lap": "32",
+        "Time of Day": "17:52:04",
+        "Time": "22.422",
+        "Total": "43.557",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/georus01/2026mercedesgeorus01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Stops": "1",
+        "No.": "81",
+        "Driver": "Oscar Piastri",
+        "Team": "McLaren",
+        "Lap": "34",
+        "Time of Day": "17:54:55",
+        "Time": "21.265",
+        "Total": "21.265",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/oscpia01/2026mclarenoscpia01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "3",
+        "Driver": "Max Verstappen",
+        "Team": "Red Bull Racing",
+        "Lap": "34",
+        "Time of Day": "17:55:05",
+        "Time": "21.884",
+        "Total": "43.348",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "43",
+        "Driver": "Franco Colapinto",
+        "Team": "Alpine",
+        "Lap": "34",
+        "Time of Day": "17:56:05",
+        "Time": "22.300",
+        "Total": "44.362",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/fracol01/2026alpinefracol01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "55",
+        "Driver": "Carlos Sainz",
+        "Team": "Williams",
+        "Lap": "34",
+        "Time of Day": "17:56:08",
+        "Time": "21.388",
+        "Total": "45.186",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/carsai01/2026williamscarsai01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "6",
+        "Driver": "Isack Hadjar",
+        "Team": "Red Bull Racing",
+        "Lap": "35",
+        "Time of Day": "17:56:47",
+        "Time": "21.968",
+        "Total": "44.100",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/isahad01/2026redbullracingisahad01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "44",
+        "Driver": "Lewis Hamilton",
+        "Team": "Ferrari",
+        "Lap": "36",
+        "Time of Day": "17:58:12",
+        "Time": "21.609",
+        "Total": "43.006",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "18",
+        "Driver": "Lance Stroll",
+        "Team": "Aston Martin",
+        "Lap": "36",
+        "Time of Day": "17:59:30",
+        "Time": "24.778",
+        "Total": "52.072",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/lanstr01/2026astonmartinlanstr01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "14",
+        "Driver": "Fernando Alonso",
+        "Team": "Aston Martin",
+        "Lap": "37",
+        "Time of Day": "18:00:58",
+        "Time": "21.439",
+        "Total": "43.074",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/feralo01/2026astonmartinferalo01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "16",
+        "Driver": "Charles Leclerc",
+        "Team": "Ferrari",
+        "Lap": "38",
+        "Time of Day": "18:01:30",
+        "Time": "21.351",
+        "Total": "43.318",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "11",
+        "Driver": "Sergio Perez",
+        "Team": "Cadillac",
+        "Lap": "37",
+        "Time of Day": "18:02:04",
+        "Time": "22.064",
+        "Total": "44.357",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/serper01/2026cadillacserper01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "87",
+        "Driver": "Oliver Bearman",
+        "Team": "Haas F1 Team",
+        "Lap": "38",
+        "Time of Day": "18:02:24",
+        "Time": "22.050",
+        "Total": "45.356",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/olibea01/2026haasf1teamolibea01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "27",
+        "Driver": "Nico Hulkenberg",
+        "Team": "Audi",
+        "Lap": "38",
+        "Time of Day": "18:02:25",
+        "Time": "21.664",
+        "Total": "43.277",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/nichul01/2026audinichul01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "51",
+        "Driver": "Rafael Camara",
+        "Team": "Haas F1 Team",
+        "Lap": "41",
+        "Time of Day": "18:07:22",
+        "Time": "22.045",
+        "Total": "44.361",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/rafcam01/2026haasf1teamrafcam01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Stops": "2",
+        "No.": "23",
+        "Driver": "Alexander Albon",
+        "Team": "Williams",
+        "Lap": "42",
+        "Time of Day": "18:08:42",
+        "Time": "28.180",
+        "Total": "49.163",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/alealb01/2026williamsalealb01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  {
+    "year": 2026,
+    "section": "races",
+    "race": {
+      "race_id": "1302",
+      "slug": "abu-dhabi",
+      "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+    },
+    "driver": null,
+    "team": null,
+    "award": null,
+    "session": "1",
+    "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/1",
+    "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - PRACTICE 1",
+    "event_date": "04 - 06 Dec 2026",
+    "circuit": "Yas Marina Circuit, Yas Marina",
+    "table_index": 0,
+    "columns": [
+      "Pos.",
+      "No.",
+      "Driver",
+      "Team",
+      "Time / Gap",
+      "Laps"
+    ],
+    "rows": [
+      {
+        "Pos.": "1",
+        "No.": "3",
+        "Driver": "Max Verstappen",
+        "Team": "Red Bull Racing",
+        "Time / Gap": "1:26.381",
+        "Laps": "25",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Pos.": "2",
+        "No.": "16",
+        "Driver": "Charles Leclerc",
+        "Team": "Ferrari",
+        "Time / Gap": "+0.254s",
+        "Laps": "22",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Pos.": "3",
+        "No.": "44",
+        "Driver": "Lewis Hamilton",
+        "Team": "Ferrari",
+        "Time / Gap": "+0.292s",
+        "Laps": "23",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Pos.": "4",
+        "No.": "81",
+        "Driver": "Oscar Piastri",
+        "Team": "McLaren",
+        "Time / Gap": "+0.326s",
+        "Laps": "27",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/oscpia01/2026mclarenoscpia01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ]
+      },
+      {
+        "Pos.": "5",
+        "No.": "36",
+        "Driver": "Ayumu Iwasa",
+        "Team": "Red Bull Racing",
+        "Time / Gap": "+0.342s",
+        "Laps": "24",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/ayuiwa01/2026redbullracingayuiwa01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Pos.": "6",
+        "No.": "12",
+        "Driver": "Kimi Antonelli",
+        "Team": "Mercedes",
+        "Time / Gap": "+0.346s",
+        "Laps": "27",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Pos.": "7",
+        "No.": "72",
+        "Driver": "Frederik Vesti",
+        "Team": "Mercedes",
+        "Time / Gap": "+0.642s",
+        "Laps": "25",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/freves01/2026mercedesfreves01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Pos.": "8",
+        "No.": "1",
+        "Driver": "Lando Norris",
+        "Team": "McLaren",
+        "Time / Gap": "+0.676s",
+        "Laps": "26",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/lannor01/2026mclarenlannor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ]
+      },
+      {
+        "Pos.": "9",
+        "No.": "87",
+        "Driver": "Oliver Bearman",
+        "Team": "Haas F1 Team",
+        "Time / Gap": "+0.859s",
+        "Laps": "26",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/olibea01/2026haasf1teamolibea01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Pos.": "10",
+        "No.": "10",
+        "Driver": "Pierre Gasly",
+        "Team": "Alpine",
+        "Time / Gap": "+0.902s",
+        "Laps": "28",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/piegas01/2026alpinepiegas01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ]
+      },
+      {
+        "Pos.": "11",
+        "No.": "55",
+        "Driver": "Carlos Sainz",
+        "Team": "Williams",
+        "Time / Gap": "+0.975s",
+        "Laps": "29",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/carsai01/2026williamscarsai01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      },
+      {
+        "Pos.": "12",
+        "No.": "41",
+        "Driver": "Arvid Lindblad",
+        "Team": "Racing Bulls",
+        "Time / Gap": "+0.999s",
+        "Laps": "28",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/racingbulls/arvlin01/2026racingbullsarvlin01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ]
+      },
+      {
+        "Pos.": "13",
+        "No.": "5",
+        "Driver": "Gabriel Bortoleto",
+        "Team": "Audi",
+        "Time / Gap": "+1.118s",
+        "Laps": "25",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/gabbor01/2026audigabbor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Pos.": "14",
+        "No.": "27",
+        "Driver": "Nico Hulkenberg",
+        "Team": "Audi",
+        "Time / Gap": "+1.155s",
+        "Laps": "28",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/nichul01/2026audinichul01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Pos.": "15",
+        "No.": "43",
+        "Driver": "Franco Colapinto",
+        "Team": "Alpine",
+        "Time / Gap": "+1.202s",
+        "Laps": "27",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/fracol01/2026alpinefracol01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ]
+      },
+      {
+        "Pos.": "16",
+        "No.": "30",
+        "Driver": "Liam Lawson",
+        "Team": "Racing Bulls",
+        "Time / Gap": "+1.370s",
+        "Laps": "25",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/racingbulls/lialaw01/2026racingbullslialaw01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ]
+      },
+      {
+        "Pos.": "17",
+        "No.": "23",
+        "Driver": "Alexander Albon",
+        "Team": "Williams",
+        "Time / Gap": "+1.711s",
+        "Laps": "19",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/alealb01/2026williamsalealb01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      },
+      {
+        "Pos.": "18",
+        "No.": "51",
+        "Driver": "Rafael Camara",
+        "Team": "Haas F1 Team",
+        "Time / Gap": "+1.728s",
+        "Laps": "18",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/rafcam01/2026haasf1teamrafcam01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Pos.": "19",
+        "No.": "11",
+        "Driver": "Sergio Perez",
+        "Team": "Cadillac",
+        "Time / Gap": "+2.360s",
+        "Laps": "25",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/serper01/2026cadillacserper01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ]
+      },
+      {
+        "Pos.": "20",
+        "No.": "35",
+        "Driver": "Stoffel Vandoorne",
+        "Team": "Aston Martin",
+        "Time / Gap": "+2.383s",
+        "Laps": "27",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/stovan01/2026astonmartinstovan01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      },
+      {
+        "Pos.": "21",
+        "No.": "34",
+        "Driver": "Jak Crawford",
+        "Team": "Aston Martin",
+        "Time / Gap": "+2.861s",
+        "Laps": "22",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/jakcra01/2026astonmartinjakcra01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      },
+      {
+        "Pos.": "22",
+        "No.": "77",
+        "Driver": "Valtteri Bottas",
+        "Team": "Cadillac",
+        "Time / Gap": "+5.021s",
+        "Laps": "7",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/valbot01/2026cadillacvalbot01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  {
+    "year": 2026,
+    "section": "races",
+    "race": {
+      "race_id": "1302",
+      "slug": "abu-dhabi",
+      "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+    },
+    "driver": null,
+    "team": null,
+    "award": null,
+    "session": "2",
+    "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/2",
+    "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - PRACTICE 2",
+    "event_date": "04 - 06 Dec 2026",
+    "circuit": "Yas Marina Circuit, Yas Marina",
+    "table_index": 0,
+    "columns": [
+      "Pos.",
+      "No.",
+      "Driver",
+      "Team",
+      "Time / Gap",
+      "Laps"
+    ],
+    "rows": [
+      {
+        "Pos.": "1",
+        "No.": "1",
+        "Driver": "Lando Norris",
+        "Team": "McLaren",
+        "Time / Gap": "1:25.178",
+        "Laps": "30",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/lannor01/2026mclarenlannor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ]
+      },
+      {
+        "Pos.": "2",
+        "No.": "3",
+        "Driver": "Max Verstappen",
+        "Team": "Red Bull Racing",
+        "Time / Gap": "+0.141s",
+        "Laps": "30",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Pos.": "3",
+        "No.": "63",
+        "Driver": "George Russell",
+        "Team": "Mercedes",
+        "Time / Gap": "+0.592s",
+        "Laps": "31",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/georus01/2026mercedesgeorus01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Pos.": "4",
+        "No.": "16",
+        "Driver": "Charles Leclerc",
+        "Team": "Ferrari",
+        "Time / Gap": "+0.676s",
+        "Laps": "31",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Pos.": "5",
+        "No.": "12",
+        "Driver": "Kimi Antonelli",
+        "Team": "Mercedes",
+        "Time / Gap": "+0.812s",
+        "Laps": "30",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Pos.": "6",
+        "No.": "6",
+        "Driver": "Isack Hadjar",
+        "Team": "Red Bull Racing",
+        "Time / Gap": "+0.836s",
+        "Laps": "30",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/isahad01/2026redbullracingisahad01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Pos.": "7",
+        "No.": "81",
+        "Driver": "Oscar Piastri",
+        "Team": "McLaren",
+        "Time / Gap": "+0.877s",
+        "Laps": "31",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/oscpia01/2026mclarenoscpia01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ]
+      },
+      {
+        "Pos.": "8",
+        "No.": "44",
+        "Driver": "Lewis Hamilton",
+        "Team": "Ferrari",
+        "Time / Gap": "+0.951s",
+        "Laps": "28",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Pos.": "9",
+        "No.": "10",
+        "Driver": "Pierre Gasly",
+        "Team": "Alpine",
+        "Time / Gap": "+1.076s",
+        "Laps": "33",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/piegas01/2026alpinepiegas01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ]
+      },
+      {
+        "Pos.": "10",
+        "No.": "27",
+        "Driver": "Nico Hulkenberg",
+        "Team": "Audi",
+        "Time / Gap": "+1.206s",
+        "Laps": "32",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/nichul01/2026audinichul01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Pos.": "11",
+        "No.": "5",
+        "Driver": "Gabriel Bortoleto",
+        "Team": "Audi",
+        "Time / Gap": "+1.302s",
+        "Laps": "30",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/gabbor01/2026audigabbor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Pos.": "12",
+        "No.": "43",
+        "Driver": "Franco Colapinto",
+        "Team": "Alpine",
+        "Time / Gap": "+1.302s",
+        "Laps": "31",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/fracol01/2026alpinefracol01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ]
+      },
+      {
+        "Pos.": "13",
+        "No.": "87",
+        "Driver": "Oliver Bearman",
+        "Team": "Haas F1 Team",
+        "Time / Gap": "+1.603s",
+        "Laps": "31",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/olibea01/2026haasf1teamolibea01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Pos.": "14",
+        "No.": "30",
+        "Driver": "Liam Lawson",
+        "Team": "Racing Bulls",
+        "Time / Gap": "+1.624s",
+        "Laps": "26",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/racingbulls/lialaw01/2026racingbullslialaw01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ]
+      },
+      {
+        "Pos.": "15",
+        "No.": "41",
+        "Driver": "Arvid Lindblad",
+        "Team": "Racing Bulls",
+        "Time / Gap": "+1.910s",
+        "Laps": "7",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/racingbulls/arvlin01/2026racingbullsarvlin01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ]
+      },
+      {
+        "Pos.": "16",
+        "No.": "51",
+        "Driver": "Rafael Camara",
+        "Team": "Haas F1 Team",
+        "Time / Gap": "+2.021s",
+        "Laps": "30",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/rafcam01/2026haasf1teamrafcam01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Pos.": "17",
+        "No.": "55",
+        "Driver": "Carlos Sainz",
+        "Team": "Williams",
+        "Time / Gap": "+2.024s",
+        "Laps": "30",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/carsai01/2026williamscarsai01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      },
+      {
+        "Pos.": "18",
+        "No.": "14",
+        "Driver": "Fernando Alonso",
+        "Team": "Aston Martin",
+        "Time / Gap": "+2.132s",
+        "Laps": "28",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/feralo01/2026astonmartinferalo01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      },
+      {
+        "Pos.": "19",
+        "No.": "23",
+        "Driver": "Alexander Albon",
+        "Team": "Williams",
+        "Time / Gap": "+2.243s",
+        "Laps": "28",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/alealb01/2026williamsalealb01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      },
+      {
+        "Pos.": "20",
+        "No.": "77",
+        "Driver": "Valtteri Bottas",
+        "Team": "Cadillac",
+        "Time / Gap": "+2.552s",
+        "Laps": "32",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/valbot01/2026cadillacvalbot01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ]
+      },
+      {
+        "Pos.": "21",
+        "No.": "11",
+        "Driver": "Sergio Perez",
+        "Team": "Cadillac",
+        "Time / Gap": "+2.652s",
+        "Laps": "30",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/serper01/2026cadillacserper01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ]
+      },
+      {
+        "Pos.": "22",
+        "No.": "18",
+        "Driver": "Lance Stroll",
+        "Team": "Aston Martin",
+        "Time / Gap": "+2.805s",
+        "Laps": "26",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/lanstr01/2026astonmartinlanstr01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  {
+    "year": 2026,
+    "section": "races",
+    "race": {
+      "race_id": "1302",
+      "slug": "abu-dhabi",
+      "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+    },
+    "driver": null,
+    "team": null,
+    "award": null,
+    "session": "3",
+    "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/3",
+    "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - PRACTICE 3",
+    "event_date": "04 - 06 Dec 2026",
+    "circuit": "Yas Marina Circuit, Yas Marina",
+    "table_index": 0,
+    "columns": [
+      "Pos.",
+      "No.",
+      "Driver",
+      "Team",
+      "Time / Gap",
+      "Laps"
+    ],
+    "rows": [
+      {
+        "Pos.": "1",
+        "No.": "1",
+        "Driver": "Lando Norris",
+        "Team": "McLaren",
+        "Time / Gap": "1:24.902",
+        "Laps": "17",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/lannor01/2026mclarenlannor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ]
+      },
+      {
+        "Pos.": "2",
+        "No.": "63",
+        "Driver": "George Russell",
+        "Team": "Mercedes",
+        "Time / Gap": "+0.160s",
+        "Laps": "16",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/georus01/2026mercedesgeorus01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Pos.": "3",
+        "No.": "81",
+        "Driver": "Oscar Piastri",
+        "Team": "McLaren",
+        "Time / Gap": "+0.202s",
+        "Laps": "16",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/oscpia01/2026mclarenoscpia01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ]
+      },
+      {
+        "Pos.": "4",
+        "No.": "3",
+        "Driver": "Max Verstappen",
+        "Team": "Red Bull Racing",
+        "Time / Gap": "+0.253s",
+        "Laps": "14",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Pos.": "5",
+        "No.": "12",
+        "Driver": "Kimi Antonelli",
+        "Team": "Mercedes",
+        "Time / Gap": "+0.394s",
+        "Laps": "17",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Pos.": "6",
+        "No.": "6",
+        "Driver": "Isack Hadjar",
+        "Team": "Red Bull Racing",
+        "Time / Gap": "+0.442s",
+        "Laps": "14",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/isahad01/2026redbullracingisahad01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Pos.": "7",
+        "No.": "44",
+        "Driver": "Lewis Hamilton",
+        "Team": "Ferrari",
+        "Time / Gap": "+0.463s",
+        "Laps": "19",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Pos.": "8",
+        "No.": "16",
+        "Driver": "Charles Leclerc",
+        "Team": "Ferrari",
+        "Time / Gap": "+0.570s",
+        "Laps": "22",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Pos.": "9",
+        "No.": "41",
+        "Driver": "Arvid Lindblad",
+        "Team": "Racing Bulls",
+        "Time / Gap": "+0.729s",
+        "Laps": "14",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/racingbulls/arvlin01/2026racingbullsarvlin01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ]
+      },
+      {
+        "Pos.": "10",
+        "No.": "5",
+        "Driver": "Gabriel Bortoleto",
+        "Team": "Audi",
+        "Time / Gap": "+0.844s",
+        "Laps": "18",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/gabbor01/2026audigabbor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Pos.": "11",
+        "No.": "30",
+        "Driver": "Liam Lawson",
+        "Team": "Racing Bulls",
+        "Time / Gap": "+1.065s",
+        "Laps": "22",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/racingbulls/lialaw01/2026racingbullslialaw01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ]
+      },
+      {
+        "Pos.": "12",
+        "No.": "27",
+        "Driver": "Nico Hulkenberg",
+        "Team": "Audi",
+        "Time / Gap": "+1.070s",
+        "Laps": "20",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/nichul01/2026audinichul01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Pos.": "13",
+        "No.": "43",
+        "Driver": "Franco Colapinto",
+        "Team": "Alpine",
+        "Time / Gap": "+1.492s",
+        "Laps": "20",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/fracol01/2026alpinefracol01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ]
+      },
+      {
+        "Pos.": "14",
+        "No.": "87",
+        "Driver": "Oliver Bearman",
+        "Team": "Haas F1 Team",
+        "Time / Gap": "+1.560s",
+        "Laps": "18",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/olibea01/2026haasf1teamolibea01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Pos.": "15",
+        "No.": "23",
+        "Driver": "Alexander Albon",
+        "Team": "Williams",
+        "Time / Gap": "+1.817s",
+        "Laps": "22",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/alealb01/2026williamsalealb01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      },
+      {
+        "Pos.": "16",
+        "No.": "55",
+        "Driver": "Carlos Sainz",
+        "Team": "Williams",
+        "Time / Gap": "+1.959s",
+        "Laps": "19",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/carsai01/2026williamscarsai01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      },
+      {
+        "Pos.": "17",
+        "No.": "51",
+        "Driver": "Rafael Camara",
+        "Team": "Haas F1 Team",
+        "Time / Gap": "+2.005s",
+        "Laps": "18",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/rafcam01/2026haasf1teamrafcam01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Pos.": "18",
+        "No.": "10",
+        "Driver": "Pierre Gasly",
+        "Team": "Alpine",
+        "Time / Gap": "+2.008s",
+        "Laps": "20",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/piegas01/2026alpinepiegas01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ]
+      },
+      {
+        "Pos.": "19",
+        "No.": "14",
+        "Driver": "Fernando Alonso",
+        "Team": "Aston Martin",
+        "Time / Gap": "+2.182s",
+        "Laps": "16",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/feralo01/2026astonmartinferalo01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      },
+      {
+        "Pos.": "20",
+        "No.": "18",
+        "Driver": "Lance Stroll",
+        "Team": "Aston Martin",
+        "Time / Gap": "+2.457s",
+        "Laps": "20",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/lanstr01/2026astonmartinlanstr01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      },
+      {
+        "Pos.": "21",
+        "No.": "77",
+        "Driver": "Valtteri Bottas",
+        "Team": "Cadillac",
+        "Time / Gap": "+2.559s",
+        "Laps": "16",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/valbot01/2026cadillacvalbot01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ]
+      },
+      {
+        "Pos.": "22",
+        "No.": "11",
+        "Driver": "Sergio Perez",
+        "Team": "Cadillac",
+        "Time / Gap": "+2.622s",
+        "Laps": "18",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/serper01/2026cadillacserper01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  {
+    "year": 2026,
+    "section": "races",
+    "race": {
+      "race_id": "1302",
+      "slug": "abu-dhabi",
+      "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+    },
+    "driver": null,
+    "team": null,
+    "award": null,
+    "session": "qualifying",
+    "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying",
+    "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - QUALIFYING",
+    "event_date": "04 - 06 Dec 2026",
+    "circuit": "Yas Marina Circuit, Yas Marina",
+    "table_index": 0,
+    "columns": [
+      "Pos.",
+      "No.",
+      "Driver",
+      "Team",
+      "Q1",
+      "Q2",
+      "Q3",
+      "Laps"
+    ],
+    "rows": [
+      {
+        "Pos.": "1",
+        "No.": "6",
+        "Driver": "Isack Hadjar",
+        "Team": "Red Bull Racing",
+        "Q1": "1:24.544",
+        "Q2": "1:24.110",
+        "Q3": "1:23.956",
+        "Laps": "15",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/isahad01/2026redbullracingisahad01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Pos.": "2",
+        "No.": "12",
+        "Driver": "Kimi Antonelli",
+        "Team": "Mercedes",
+        "Q1": "1:25.142",
+        "Q2": "1:24.692",
+        "Q3": "1:24.073",
+        "Laps": "20",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Pos.": "3",
+        "No.": "63",
+        "Driver": "George Russell",
+        "Team": "Mercedes",
+        "Q1": "1:24.965",
+        "Q2": "1:24.495",
+        "Q3": "1:24.160",
+        "Laps": "19",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/georus01/2026mercedesgeorus01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Pos.": "4",
+        "No.": "3",
+        "Driver": "Max Verstappen",
+        "Team": "Red Bull Racing",
+        "Q1": "1:24.635",
+        "Q2": "1:24.171",
+        "Q3": "1:24.164",
+        "Laps": "15",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Pos.": "5",
+        "No.": "81",
+        "Driver": "Oscar Piastri",
+        "Team": "McLaren",
+        "Q1": "1:25.028",
+        "Q2": "1:24.360",
+        "Q3": "1:24.222",
+        "Laps": "17",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/oscpia01/2026mclarenoscpia01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ]
+      },
+      {
+        "Pos.": "6",
+        "No.": "44",
+        "Driver": "Lewis Hamilton",
+        "Team": "Ferrari",
+        "Q1": "1:25.000",
+        "Q2": "1:24.578",
+        "Q3": "1:24.225",
+        "Laps": "15",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Pos.": "7",
+        "No.": "1",
+        "Driver": "Lando Norris",
+        "Team": "McLaren",
+        "Q1": "1:25.303",
+        "Q2": "1:24.534",
+        "Q3": "1:24.309",
+        "Laps": "20",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/lannor01/2026mclarenlannor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ]
+      },
+      {
+        "Pos.": "8",
+        "No.": "16",
+        "Driver": "Charles Leclerc",
+        "Team": "Ferrari",
+        "Q1": "1:24.980",
+        "Q2": "1:24.648",
+        "Q3": "1:24.390",
+        "Laps": "18",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Pos.": "9",
+        "No.": "41",
+        "Driver": "Arvid Lindblad",
+        "Team": "Racing Bulls",
+        "Q1": "1:25.171",
+        "Q2": "1:24.713",
+        "Q3": "1:24.966",
+        "Laps": "18",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/racingbulls/arvlin01/2026racingbullsarvlin01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ]
+      },
+      {
+        "Pos.": "10",
+        "No.": "30",
+        "Driver": "Liam Lawson",
+        "Team": "Racing Bulls",
+        "Q1": "1:25.375",
+        "Q2": "1:25.053",
+        "Q3": "1:25.219",
+        "Laps": "17",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/racingbulls/lialaw01/2026racingbullslialaw01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ]
+      },
+      {
+        "Pos.": "11",
+        "No.": "10",
+        "Driver": "Pierre Gasly",
+        "Team": "Alpine",
+        "Q1": "1:25.503",
+        "Q2": "1:25.169",
+        "Q3": "",
+        "Laps": "14",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/piegas01/2026alpinepiegas01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ]
+      },
+      {
+        "Pos.": "12",
+        "No.": "27",
+        "Driver": "Nico Hulkenberg",
+        "Team": "Audi",
+        "Q1": "1:25.414",
+        "Q2": "1:25.210",
+        "Q3": "",
+        "Laps": "15",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/nichul01/2026audinichul01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Pos.": "13",
+        "No.": "43",
+        "Driver": "Franco Colapinto",
+        "Team": "Alpine",
+        "Q1": "1:25.738",
+        "Q2": "1:25.320",
+        "Q3": "",
+        "Laps": "14",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/fracol01/2026alpinefracol01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ]
+      },
+      {
+        "Pos.": "14",
+        "No.": "87",
+        "Driver": "Oliver Bearman",
+        "Team": "Haas F1 Team",
+        "Q1": "1:25.602",
+        "Q2": "1:25.548",
+        "Q3": "",
+        "Laps": "12",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/olibea01/2026haasf1teamolibea01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Pos.": "15",
+        "No.": "55",
+        "Driver": "Carlos Sainz",
+        "Team": "Williams",
+        "Q1": "1:26.051",
+        "Q2": "1:25.801",
+        "Q3": "",
+        "Laps": "15",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/carsai01/2026williamscarsai01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      },
+      {
+        "Pos.": "16",
+        "No.": "5",
+        "Driver": "Gabriel Bortoleto",
+        "Team": "Audi",
+        "Q1": "1:25.476",
+        "Q2": "DNF",
+        "Q3": "",
+        "Laps": "8",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/gabbor01/2026audigabbor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Pos.": "17",
+        "No.": "23",
+        "Driver": "Alexander Albon",
+        "Team": "Williams",
+        "Q1": "1:26.102",
+        "Q2": "",
+        "Q3": "",
+        "Laps": "9",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/alealb01/2026williamsalealb01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      },
+      {
+        "Pos.": "18",
+        "No.": "51",
+        "Driver": "Rafael Camara",
+        "Team": "Haas F1 Team",
+        "Q1": "1:26.458",
+        "Q2": "",
+        "Q3": "",
+        "Laps": "8",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/rafcam01/2026haasf1teamrafcam01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Pos.": "19",
+        "No.": "14",
+        "Driver": "Fernando Alonso",
+        "Team": "Aston Martin",
+        "Q1": "1:26.513",
+        "Q2": "",
+        "Q3": "",
+        "Laps": "9",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/feralo01/2026astonmartinferalo01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      },
+      {
+        "Pos.": "20",
+        "No.": "18",
+        "Driver": "Lance Stroll",
+        "Team": "Aston Martin",
+        "Q1": "1:26.810",
+        "Q2": "",
+        "Q3": "",
+        "Laps": "9",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/lanstr01/2026astonmartinlanstr01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      },
+      {
+        "Pos.": "21",
+        "No.": "77",
+        "Driver": "Valtteri Bottas",
+        "Team": "Cadillac",
+        "Q1": "1:26.851",
+        "Q2": "",
+        "Q3": "",
+        "Laps": "9",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/valbot01/2026cadillacvalbot01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ]
+      },
+      {
+        "Pos.": "22",
+        "No.": "11",
+        "Driver": "Sergio Perez",
+        "Team": "Cadillac",
+        "Q1": "1:26.994",
+        "Q2": "",
+        "Q3": "",
+        "Laps": "9",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/serper01/2026cadillacserper01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  {
+    "year": 2026,
+    "section": "races",
+    "race": {
+      "race_id": "1302",
+      "slug": "abu-dhabi",
+      "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+    },
+    "driver": null,
+    "team": null,
+    "award": null,
     "session": "race-result",
     "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result",
     "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - RACE RESULT",
@@ -119692,25 +124087,1117 @@ window.__F1_YEAR_DATA__=[
       "No.",
       "Driver",
       "Team",
+      "Chassis",
       "Laps",
       "Time / Retired",
       "Pts."
     ],
     "rows": [
       {
-        "Pos.": "No results available",
-        "No.": "",
-        "Driver": "",
-        "Team": "",
-        "Laps": "",
-        "Time / Retired": "",
-        "Pts.": "",
-        "Pos.__images": [
+        "Pos.": "1",
+        "No.": "3",
+        "Driver": "Max Verstappen",
+        "Team": "Red Bull Racing",
+        "Laps": "58",
+        "Time / Retired": "1:27:36.635",
+        "Pts.": "25",
+        "Driver__images": [
           {
-            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iSWNvblZlY3Rvci1tb2R1bGVfeGxfX0F0eUNBIiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkVycm9yPC90aXRsZT48cGF0aCBkPSJNMTIgMTdxLjQyNCAwIC43MTMtLjI4OEEuOTcuOTcgMCAwIDAgMTMgMTZhLjk3Ljk3IDAgMCAwLS4yODctLjcxM0EuOTcuOTcgMCAwIDAgMTIgMTVhLjk3Ljk3IDAgMCAwLS43MTMuMjg3QS45Ny45NyAwIDAgMCAxMSAxNnEwIC40MjQuMjg3LjcxMi4yODguMjg4LjcxMy4yODhtLTEtNGgyVjdoLTJ6bTEgOWE5LjcgOS43IDAgMCAxLTMuOS0uNzg4IDEwLjEgMTAuMSAwIDAgMS0zLjE3NS0yLjEzN3EtMS4zNS0xLjM1LTIuMTM3LTMuMTc1QTkuNyA5LjcgMCAwIDEgMiAxMnEwLTIuMDc1Ljc4OC0zLjlhMTAuMSAxMC4xIDAgMCAxIDIuMTM3LTMuMTc1cTEuMzUtMS4zNSAzLjE3NS0yLjEzN0E5LjcgOS43IDAgMCAxIDEyIDJxMi4wNzUgMCAzLjkuNzg4YTEwLjEgMTAuMSAwIDAgMSAzLjE3NSAyLjEzN3ExLjM1IDEuMzUgMi4xMzcgMy4xNzVBOS43IDkuNyAwIDAgMSAyMiAxMmE5LjcgOS43IDAgMCAxLS43ODggMy45IDEwLjEgMTAuMSAwIDAgMS0yLjEzNyAzLjE3NXEtMS4zNSAxLjM1LTMuMTc1IDIuMTM3QTkuNyA5LjcgMCAwIDEgMTIgMjIiIGZpbGw9ImN1cnJlbnRDb2xvciI+PC9wYXRoPjwvc3ZnPg==",
-            "alt": "Error",
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+            "alt": "",
             "srcset": "",
-            "background": ""
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Chassis": "RB22"
+      },
+      {
+        "Pos.": "2",
+        "No.": "81",
+        "Driver": "Oscar Piastri",
+        "Team": "McLaren",
+        "Laps": "58",
+        "Time / Retired": "+1.672s",
+        "Pts.": "18",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/oscpia01/2026mclarenoscpia01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Chassis": "MCL40"
+      },
+      {
+        "Pos.": "3",
+        "No.": "12",
+        "Driver": "Kimi Antonelli",
+        "Team": "Mercedes",
+        "Laps": "58",
+        "Time / Retired": "+2.315s",
+        "Pts.": "15",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Chassis": "F1 W17"
+      },
+      {
+        "Pos.": "4",
+        "No.": "63",
+        "Driver": "George Russell",
+        "Team": "Mercedes",
+        "Laps": "58",
+        "Time / Retired": "+9.533s",
+        "Pts.": "12",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/georus01/2026mercedesgeorus01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Chassis": "F1 W17"
+      },
+      {
+        "Pos.": "5",
+        "No.": "1",
+        "Driver": "Lando Norris",
+        "Team": "McLaren",
+        "Laps": "58",
+        "Time / Retired": "+13.790s",
+        "Pts.": "10",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/lannor01/2026mclarenlannor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Chassis": "MCL40"
+      },
+      {
+        "Pos.": "6",
+        "No.": "44",
+        "Driver": "Lewis Hamilton",
+        "Team": "Ferrari",
+        "Laps": "58",
+        "Time / Retired": "+15.802s",
+        "Pts.": "8",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Chassis": "SF-26"
+      },
+      {
+        "Pos.": "7",
+        "No.": "16",
+        "Driver": "Charles Leclerc",
+        "Team": "Ferrari",
+        "Laps": "58",
+        "Time / Retired": "+17.050s",
+        "Pts.": "6",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Chassis": "SF-26"
+      },
+      {
+        "Pos.": "8",
+        "No.": "6",
+        "Driver": "Isack Hadjar",
+        "Team": "Red Bull Racing",
+        "Laps": "58",
+        "Time / Retired": "+23.772s",
+        "Pts.": "4",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/isahad01/2026redbullracingisahad01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Chassis": "RB22"
+      },
+      {
+        "Pos.": "9",
+        "No.": "10",
+        "Driver": "Pierre Gasly",
+        "Team": "Alpine",
+        "Laps": "58",
+        "Time / Retired": "+74.443s",
+        "Pts.": "2",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/piegas01/2026alpinepiegas01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Chassis": "A526"
+      },
+      {
+        "Pos.": "10",
+        "No.": "87",
+        "Driver": "Oliver Bearman",
+        "Team": "Haas F1 Team",
+        "Laps": "58",
+        "Time / Retired": "+83.174s",
+        "Pts.": "1",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/olibea01/2026haasf1teamolibea01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Chassis": "VF-26"
+      },
+      {
+        "Pos.": "11",
+        "No.": "43",
+        "Driver": "Franco Colapinto",
+        "Team": "Alpine",
+        "Laps": "58",
+        "Time / Retired": "+85.366s",
+        "Pts.": "0",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/fracol01/2026alpinefracol01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Chassis": "A526"
+      },
+      {
+        "Pos.": "12",
+        "No.": "27",
+        "Driver": "Nico Hulkenberg",
+        "Team": "Audi",
+        "Laps": "58",
+        "Time / Retired": "+86.310s",
+        "Pts.": "0",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/nichul01/2026audinichul01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Chassis": "R26"
+      },
+      {
+        "Pos.": "13",
+        "No.": "30",
+        "Driver": "Liam Lawson",
+        "Team": "Racing Bulls",
+        "Laps": "58",
+        "Time / Retired": "+86.852s",
+        "Pts.": "0",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/racingbulls/lialaw01/2026racingbullslialaw01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Chassis": "VCARB 03"
+      },
+      {
+        "Pos.": "14",
+        "No.": "55",
+        "Driver": "Carlos Sainz",
+        "Team": "Williams",
+        "Laps": "57",
+        "Time / Retired": "+1 lap",
+        "Pts.": "0",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/carsai01/2026williamscarsai01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Chassis": "FW48"
+      },
+      {
+        "Pos.": "15",
+        "No.": "51",
+        "Driver": "Rafael Camara",
+        "Team": "Haas F1 Team",
+        "Laps": "57",
+        "Time / Retired": "+1 lap",
+        "Pts.": "0",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/rafcam01/2026haasf1teamrafcam01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Chassis": "VF-26"
+      },
+      {
+        "Pos.": "16",
+        "No.": "14",
+        "Driver": "Fernando Alonso",
+        "Team": "Aston Martin",
+        "Laps": "57",
+        "Time / Retired": "+1 lap",
+        "Pts.": "0",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/feralo01/2026astonmartinferalo01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Chassis": "AMR26"
+      },
+      {
+        "Pos.": "17",
+        "No.": "23",
+        "Driver": "Alexander Albon",
+        "Team": "Williams",
+        "Laps": "57",
+        "Time / Retired": "+1 lap",
+        "Pts.": "0",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/alealb01/2026williamsalealb01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Chassis": "FW48"
+      },
+      {
+        "Pos.": "18",
+        "No.": "18",
+        "Driver": "Lance Stroll",
+        "Team": "Aston Martin",
+        "Laps": "57",
+        "Time / Retired": "+1 lap",
+        "Pts.": "0",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/lanstr01/2026astonmartinlanstr01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Chassis": "AMR26"
+      },
+      {
+        "Pos.": "19",
+        "No.": "11",
+        "Driver": "Sergio Perez",
+        "Team": "Cadillac",
+        "Laps": "56",
+        "Time / Retired": "+2 laps",
+        "Pts.": "0",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/serper01/2026cadillacserper01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Chassis": "MAC-26"
+      },
+      {
+        "Pos.": "NC",
+        "No.": "5",
+        "Driver": "Gabriel Bortoleto",
+        "Team": "Audi",
+        "Laps": "36",
+        "Time / Retired": "DNF",
+        "Pts.": "0",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/gabbor01/2026audigabbor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Chassis": "R26"
+      },
+      {
+        "Pos.": "NC",
+        "No.": "77",
+        "Driver": "Valtteri Bottas",
+        "Team": "Cadillac",
+        "Laps": "23",
+        "Time / Retired": "DNF",
+        "Pts.": "0",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/valbot01/2026cadillacvalbot01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Chassis": "MAC-26"
+      },
+      {
+        "Pos.": "NC",
+        "No.": "41",
+        "Driver": "Arvid Lindblad",
+        "Team": "Racing Bulls",
+        "Laps": "0",
+        "Time / Retired": "DNF",
+        "Pts.": "0",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/racingbulls/arvlin01/2026racingbullsarvlin01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Chassis": "VCARB 03"
+      }
+    ],
+    "notes": [
+      "Note - Lawson received a five-second time penalty for exceeding track limits. Norris received a five-second time penalty for leaving the track and gaining an advantage. Result subject to notice of intention to appeal by McLaren against Norris' penalty."
+    ]
+  },
+  {
+    "year": 2026,
+    "section": "races",
+    "race": {
+      "race_id": "1302",
+      "slug": "abu-dhabi",
+      "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+    },
+    "driver": null,
+    "team": null,
+    "award": null,
+    "session": "starting-grid",
+    "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/starting-grid",
+    "title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - STARTING GRID",
+    "event_date": "04 - 06 Dec 2026",
+    "circuit": "Yas Marina Circuit, Yas Marina",
+    "table_index": 0,
+    "columns": [
+      "Pos.",
+      "No.",
+      "Driver",
+      "Team",
+      "Time"
+    ],
+    "rows": [
+      {
+        "Pos.": "1",
+        "No.": "6",
+        "Driver": "Isack Hadjar",
+        "Team": "Red Bull Racing",
+        "Time": "1:23.956",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/isahad01/2026redbullracingisahad01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Pos.": "2",
+        "No.": "12",
+        "Driver": "Kimi Antonelli",
+        "Team": "Mercedes",
+        "Time": "1:24.073",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Pos.": "3",
+        "No.": "63",
+        "Driver": "George Russell",
+        "Team": "Mercedes",
+        "Time": "1:24.160",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mercedes/georus01/2026mercedesgeorus01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mercedes/2026mercedeslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#27f4d2"
+          }
+        ]
+      },
+      {
+        "Pos.": "4",
+        "No.": "3",
+        "Driver": "Max Verstappen",
+        "Team": "Red Bull Racing",
+        "Time": "1:24.164",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/redbullracing/2026redbullracinglogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#3671c6"
+          }
+        ]
+      },
+      {
+        "Pos.": "5",
+        "No.": "81",
+        "Driver": "Oscar Piastri",
+        "Team": "McLaren",
+        "Time": "1:24.222",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/oscpia01/2026mclarenoscpia01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ]
+      },
+      {
+        "Pos.": "6",
+        "No.": "44",
+        "Driver": "Lewis Hamilton",
+        "Team": "Ferrari",
+        "Time": "1:24.225",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Pos.": "7",
+        "No.": "1",
+        "Driver": "Lando Norris",
+        "Team": "McLaren",
+        "Time": "1:24.309",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/mclaren/lannor01/2026mclarenlannor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/mclaren/2026mclarenlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff8000"
+          }
+        ]
+      },
+      {
+        "Pos.": "8",
+        "No.": "16",
+        "Driver": "Charles Leclerc",
+        "Team": "Ferrari",
+        "Time": "1:24.390",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/ferrari/2026ferrarilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#e8002d"
+          }
+        ]
+      },
+      {
+        "Pos.": "9",
+        "No.": "41",
+        "Driver": "Arvid Lindblad",
+        "Team": "Racing Bulls",
+        "Time": "1:24.966",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/racingbulls/arvlin01/2026racingbullsarvlin01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ]
+      },
+      {
+        "Pos.": "10",
+        "No.": "30",
+        "Driver": "Liam Lawson",
+        "Team": "Racing Bulls",
+        "Time": "1:25.219",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/racingbulls/lialaw01/2026racingbullslialaw01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/racingbulls/2026racingbullslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#6692ff"
+          }
+        ]
+      },
+      {
+        "Pos.": "11",
+        "No.": "10",
+        "Driver": "Pierre Gasly",
+        "Team": "Alpine",
+        "Time": "1:25.169",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/piegas01/2026alpinepiegas01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ]
+      },
+      {
+        "Pos.": "12",
+        "No.": "27",
+        "Driver": "Nico Hulkenberg",
+        "Team": "Audi",
+        "Time": "1:25.210",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/nichul01/2026audinichul01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Pos.": "13",
+        "No.": "43",
+        "Driver": "Franco Colapinto",
+        "Team": "Alpine",
+        "Time": "1:25.320",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/alpine/fracol01/2026alpinefracol01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/alpine/2026alpinelogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#00a1e8"
+          }
+        ]
+      },
+      {
+        "Pos.": "14",
+        "No.": "87",
+        "Driver": "Oliver Bearman",
+        "Team": "Haas F1 Team",
+        "Time": "1:25.548",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/olibea01/2026haasf1teamolibea01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Pos.": "15",
+        "No.": "55",
+        "Driver": "Carlos Sainz",
+        "Team": "Williams",
+        "Time": "1:25.801",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/carsai01/2026williamscarsai01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      },
+      {
+        "Pos.": "16",
+        "No.": "5",
+        "Driver": "Gabriel Bortoleto",
+        "Team": "Audi",
+        "Time": "",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/audi/gabbor01/2026audigabbor01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/audi/2026audilogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#ff2d00"
+          }
+        ]
+      },
+      {
+        "Pos.": "17",
+        "No.": "23",
+        "Driver": "Alexander Albon",
+        "Team": "Williams",
+        "Time": "1:26.102",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/williams/alealb01/2026williamsalealb01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/williams/2026williamslogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#1868db"
+          }
+        ]
+      },
+      {
+        "Pos.": "18",
+        "No.": "51",
+        "Driver": "Rafael Camara",
+        "Team": "Haas F1 Team",
+        "Time": "1:26.458",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/haasf1team/rafcam01/2026haasf1teamrafcam01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/haasf1team/2026haasf1teamlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#dee1e2"
+          }
+        ]
+      },
+      {
+        "Pos.": "19",
+        "No.": "14",
+        "Driver": "Fernando Alonso",
+        "Team": "Aston Martin",
+        "Time": "1:26.513",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/feralo01/2026astonmartinferalo01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      },
+      {
+        "Pos.": "20",
+        "No.": "18",
+        "Driver": "Lance Stroll",
+        "Team": "Aston Martin",
+        "Time": "1:26.810",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/astonmartin/lanstr01/2026astonmartinlanstr01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/astonmartin/2026astonmartinlogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#229971"
+          }
+        ]
+      },
+      {
+        "Pos.": "21",
+        "No.": "77",
+        "Driver": "Valtteri Bottas",
+        "Team": "Cadillac",
+        "Time": "1:26.851",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/valbot01/2026cadillacvalbot01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ]
+      },
+      {
+        "Pos.": "22",
+        "No.": "11",
+        "Driver": "Sergio Perez",
+        "Team": "Cadillac",
+        "Time": "1:26.994",
+        "Driver__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/d_common:f1:2026:fallback:driver:2026fallbackdriverright.webp/v1740000001/common/f1/2026/cadillac/serper01/2026cadillacserper01right.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
+          }
+        ],
+        "Team__images": [
+          {
+            "src": "https://media.formula1.com/image/upload/c_lfill,w_64/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogowhite.webp",
+            "alt": "",
+            "srcset": "",
+            "background": "background-color:#aaaaad"
           }
         ]
       }
@@ -125658,7 +131145,7 @@ window.__F1_YEAR_DATA__=[
       {
         "Pos.": "1",
         "Team": "Mercedes",
-        "Pts.": "709",
+        "Pts.": "736",
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Mercedes"
         ],
@@ -125674,7 +131161,7 @@ window.__F1_YEAR_DATA__=[
       {
         "Pos.": "2",
         "Team": "Ferrari",
-        "Pts.": "531",
+        "Pts.": "545",
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Ferrari"
         ],
@@ -125690,7 +131177,7 @@ window.__F1_YEAR_DATA__=[
       {
         "Pos.": "3",
         "Team": "Red Bull Racing",
-        "Pts.": "456",
+        "Pts.": "485",
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Red-Bull-Racing-Red-Bull-Ford"
         ],
@@ -125706,7 +131193,7 @@ window.__F1_YEAR_DATA__=[
       {
         "Pos.": "4",
         "Team": "McLaren",
-        "Pts.": "456",
+        "Pts.": "484",
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/McLaren-Mercedes"
         ],
@@ -125738,7 +131225,7 @@ window.__F1_YEAR_DATA__=[
       {
         "Pos.": "6",
         "Team": "Alpine",
-        "Pts.": "87",
+        "Pts.": "89",
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Alpine-Mercedes"
         ],
@@ -125754,7 +131241,7 @@ window.__F1_YEAR_DATA__=[
       {
         "Pos.": "7",
         "Team": "Haas F1 Team",
-        "Pts.": "31",
+        "Pts.": "32",
         "Team__links": [
           "https://www.formula1.com/en/results/2026/team/Haas-Ferrari"
         ],
@@ -126207,6 +131694,22 @@ window.__F1_YEAR_DATA__=[
             "background": ""
           }
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Pts.": "2",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ]
       }
     ],
     "notes": []
@@ -126580,6 +132083,22 @@ window.__F1_YEAR_DATA__=[
           {
             "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6U286KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlNvOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
             "alt": "Flag of Qatar",
+            "srcset": "",
+            "background": ""
+          }
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
@@ -126961,6 +132480,22 @@ window.__F1_YEAR_DATA__=[
             "background": ""
           }
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ]
       }
     ],
     "notes": []
@@ -127334,6 +132869,22 @@ window.__F1_YEAR_DATA__=[
           {
             "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6U286KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlNvOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
             "alt": "Flag of Qatar",
+            "srcset": "",
+            "background": ""
+          }
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
@@ -127715,6 +133266,22 @@ window.__F1_YEAR_DATA__=[
             "background": ""
           }
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ]
       }
     ],
     "notes": []
@@ -128088,6 +133655,22 @@ window.__F1_YEAR_DATA__=[
           {
             "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6U286KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlNvOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
             "alt": "Flag of Qatar",
+            "srcset": "",
+            "background": ""
+          }
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Pts.": "14",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
@@ -128469,6 +134052,22 @@ window.__F1_YEAR_DATA__=[
             "background": ""
           }
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Pts.": "1",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ]
       }
     ],
     "notes": []
@@ -128842,6 +134441,22 @@ window.__F1_YEAR_DATA__=[
           {
             "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6U286KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlNvOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
             "alt": "Flag of Qatar",
+            "srcset": "",
+            "background": ""
+          }
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Pts.": "28",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
@@ -129223,6 +134838,22 @@ window.__F1_YEAR_DATA__=[
             "background": ""
           }
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Pts.": "27",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ]
       }
     ],
     "notes": []
@@ -129600,6 +135231,22 @@ window.__F1_YEAR_DATA__=[
             "background": ""
           }
         ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Pts.": "0",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
+            "srcset": "",
+            "background": ""
+          }
+        ]
       }
     ],
     "notes": []
@@ -129973,6 +135620,22 @@ window.__F1_YEAR_DATA__=[
           {
             "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTcgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgUWF0YXI8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTE5NDk6U286KSI+PHBhdGggZD0iTTI4LjM2MjkgNTUuNDE5M0M0My42NjIgNTUuNDE5MyA1Ni4wNjQ1IDQzLjAxNjkgNTYuMDY0NSAyNy43MTc3QzU2LjA2NDUgMTIuNDE4NSA0My42NjIgMC4wMTYxMTMzIDI4LjM2MjkgMC4wMTYxMTMzQzEzLjA2MzcgMC4wMTYxMTMzIDAuNjYxMjU1IDEyLjQxODUgMC42NjEyNTUgMjcuNzE3N0MwLjY2MTI1NSA0My4wMTY5IDEzLjA2MzcgNTUuNDE5MyAyOC4zNjI5IDU1LjQxOTNaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTU2LjA2NDMgMjcuNzE3N0M1Ni4wNjQzIDEyLjQxODYgNDMuNjYxOCAwLjAxNjExMzMgMjguMzYyNyAwLjAxNjExMzNDMjIuOTQzNiAwLjAxNjExMzMgMTcuODg4NyAxLjU3Mzc5IDEzLjYxODkgNC4yNjM0NEwxOS42OTA5IDYuODQzMjZMMTEuNTAwOSAxMC4zMjMxTDE5LjY5MDkgMTMuODAyOEwxMS41MDA5IDE3LjI4MjNMMTkuNjkwOSAyMC43NjE4TDExLjUwMDkgMjQuMjQwOEwxOS42OTA5IDI3LjcxOTdMMTEuNTAwOSAzMS4xOTkzTDE5LjY5MDkgMzQuNjc4NkwxMS41MDA5IDM4LjE1NzdMMTkuNjkwOSA0MS42MzdMMTEuNTAwOSA0NS4xMTY2TDE5LjY5MDkgNDguNTk1N0wxMy42MjE3IDUxLjE3NDFDMTcuODkwOCA1My44NjI0IDIyLjk0NDYgNTUuNDE5MyAyOC4zNjI3IDU1LjQxOTNDNDMuNjYxOCA1NS40MTkzIDU2LjA2NDMgNDMuMDE2OCA1Ni4wNjQzIDI3LjcxNzdaIiBmaWxsPSIjNzUxQTQ2Ij48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzExOTQ5OlNvOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC42NjEwMTEgMC4wMTYxMTMzKSIgd2lkdGg9IjU1LjQwMzIiPjwvcmVjdD48L2NsaXBQYXRoPjwvZGVmcz48L3N2Zz4=",
             "alt": "Flag of Qatar",
+            "srcset": "",
+            "background": ""
+          }
+        ]
+      },
+      {
+        "Grand Prix": "Abu Dhabi",
+        "Date": "06 Dec",
+        "Pts.": "29",
+        "Grand Prix__links": [
+          "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        ],
+        "Grand Prix__images": [
+          {
+            "src": "data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iQ291bnRyeUZsYWctbW9kdWxlX2ZsYWdfX1ktWDM3IENvdW50cnlGbGFnLW1vZHVsZV9tZF9fUVMyZlggQ291bnRyeUZsYWctbW9kdWxlX25ldXRyYWxfXzNpQW41IiBmaWxsPSJub25lIiBoZWlnaHQ9IjFlbSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgNTYgNTYiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkZsYWcgb2YgVW5pdGVkIEFyYWIgRW1pcmF0ZXM8L3RpdGxlPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF85MzZfMTI0MzQ6U3A6KSI+PHBhdGggZD0iTTI3Ljk1OTUgNTUuODM4OEM0My4yNTg3IDU1LjgzODggNTUuNjYxMiA0My40MzYzIDU1LjY2MTIgMjguMTM3MkM1NS42NjEyIDEyLjgzOCA0My4yNTg3IDAuNDM1NTQ3IDI3Ljk1OTUgMC40MzU1NDdDMTIuNjYwNCAwLjQzNTU0NyAwLjI1NzkzNSAxMi44MzggMC4yNTc5MzUgMjguMTM3MkMwLjI1NzkzNSA0My40MzYzIDEyLjY2MDQgNTUuODM4OCAyNy45NTk1IDU1LjgzODhaIiBmaWxsPSIjRjBGMEYwIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMzcuNzcyNUwxOC4zMjQxIDU0LjExNkMyMS4zMjUgNTUuMjI5NiAyNC41NzEgNTUuODM4OCAyNy45NTk0IDU1LjgzODhDMzkuODcgNTUuODM4OCA1MC4wMjQgNDguMzIxMyA1My45Mzc5IDM3Ljc3MjVIMTUuOTE1M1oiIGZpbGw9ImJsYWNrIj48L3BhdGg+PHBhdGggZD0iTTE1LjkxNTMgMTguNTAxOUwxOC4zMjQxIDIuMTU4MzVDMjEuMzI1IDEuMDQ0NzcgMjQuNTcxIDAuNDM1NTQ3IDI3Ljk1OTQgMC40MzU1NDdDMzkuODcgMC40MzU1NDcgNTAuMDI0IDcuOTUzMDcgNTMuOTM3OSAxOC41MDE5SDE1LjkxNTNaIiBmaWxsPSIjNkRBNTQ0Ij48L3BhdGg+PHBhdGggZD0iTTAuMjU3ODEyIDI4LjEzN0MwLjI1NzgxMiA0MC4wNDc4IDcuNzc1NDUgNTAuMjAxNiAxOC4zMjQxIDU0LjExNTZWMi4xNTg0NUM3Ljc3NTQ1IDYuMDcyNDkgMC4yNTc4MTIgMTYuMjI2MyAwLjI1NzgxMiAyOC4xMzdaIiBmaWxsPSIjQTIwMDFEIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfOTM2XzEyNDM0OlNwOiI+PHJlY3QgZmlsbD0id2hpdGUiIGhlaWdodD0iNTUuNDAzMiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4yNTc4MTIgMC40MzU1NDcpIiB3aWR0aD0iNTUuNDAzMiI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==",
+            "alt": "Flag of United Arab Emirates",
             "srcset": "",
             "background": ""
           }
