@@ -6,7 +6,7 @@
     },
     "2026": {
       "url": "https://www.statsf1.com/en/2026/abou-dhabi/engages.aspx",
-      "next_url": null
+      "next_url": "https://www.statsf1.com/en/2027/bahrein/engages.aspx"
     },
     "1950": {
       "url": "https://www.statsf1.com/en/1950/italie/engages.aspx",
@@ -309,5 +309,5 @@
       "next_url": "https://www.statsf1.com/en/2025/australie/engages.aspx"
     }
   },
-  "last_event_url": null
+  "last_event_url": "https://www.statsf1.com/en/2027/bahrein/engages.aspx"
 }
