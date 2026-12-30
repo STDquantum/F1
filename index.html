@@ -7,7 +7,7 @@
   <style>
     * { box-sizing: border-box }
     body { margin:0; font-family:Arial,"Microsoft YaHei",sans-serif; color:#171821; background:#f5f5f6 }
-    .wrap { width:min(1120px,90%); margin:auto }
+    .wrap { width:min(760px,90%); margin:auto }
     .hero { background:#15161d; color:white; overflow:hidden }
     .hero .wrap { padding:clamp(32px,4vw,56px) 0; position:relative }
     .hero .wrap::after {
@@ -23,7 +23,7 @@
     .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; padding:32px 0 60px }
     .card {
       position:relative; background:white; color:inherit; text-decoration:none;
-      border:1px solid #e3e3e8; border-radius:14px; padding:26px 30px;
+      border:1px solid #e3e3e8; border-radius:14px; padding:32px 24px;
       transition:border-color .18s,box-shadow .18s;
     }
     .card:hover,.card:focus-visible { border-color:#ed3428; box-shadow:0 6px 20px #1718210d }
@@ -31,12 +31,12 @@
     .card[href^="https"]::after { content:"↗" }
     .card:hover::after,.card:focus-visible::after { color:#d3160d }
     .tag { color:#c61710; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.12em }
-    h2 { margin:14px 0 0; font-size:24px }
-    .results { grid-column:1 / -1; padding-block:32px }
+    h2 { margin:10px 0 0; font-size:24px }
+    .results { grid-column:1 / -1; padding-block:38px }
     .results h2 { font-size:30px }
-    .results svg { position:absolute; right:9%; top:10%; height:80%; width:36% }
+    .results svg { position:absolute; right:8%; top:10%; height:80%; width:34% }
     @media (max-width:860px) {
-      .card { padding:22px }
+      .card { padding:28px 22px }
       .results svg { display:none }
       .card::after { right:20px; top:18px }
     }
@@ -69,25 +69,21 @@
         <use href="#track" stroke="#ed261c" stroke-width="5" stroke-dasharray="258 1000"/>
       </svg>
     </a>
-    <a class="card" href="https://stdquantum.github.io/sparkmodel-monitor/">
-      <span class="tag">Model Monitoring</span>
-      <h2>车模商店监控</h2>
-      <p>浏览车模商品目录，追踪商品变化。</p>
-    </a>
     <a class="card" href="https://stdquantum.github.io/raceland_newsletter/">
       <span class="tag">Weekly Archive</span>
       <h2>Raceland 周报</h2>
-      <p>按周浏览图片周报，或用关键词搜索往期内容。</p>
+    </a>
+    <a class="card" href="https://stdquantum.github.io/sparkmodel-monitor/">
+      <span class="tag">Model Monitoring</span>
+      <h2>车模商店监控</h2>
     </a>
     <a class="card" href="26_special_livery/index.html">
       <span class="tag">Special Livery / 2026</span>
       <h2>2026 特殊涂装</h2>
-      <p>按大奖赛浏览 2026 赛季各车队的特殊涂装与图片。</p>
     </a>
     <a class="card" href="25_special_livery/index.html">
       <span class="tag">Special Livery / 2025</span>
       <h2>2025 特殊涂装</h2>
-      <p>按大奖赛回顾 2025 赛季的特殊涂装与高清图片。</p>
     </a>
   </main>
 </body>
