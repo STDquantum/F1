@@ -7,44 +7,79 @@
   <style>
     :root{font-family:Arial,"Microsoft YaHei",sans-serif;color:#171821;background:#f4f2f0}*{box-sizing:border-box}body{margin:0}.top{background:#15161d;color:#fff;padding:30px 6vw}.top a{color:#fff;text-decoration:none;opacity:.75}.top h1{font-size:clamp(34px,6vw,70px);margin:25px 0 0;letter-spacing:-.05em}.wrap{max-width:1200px;margin:auto;padding:38px 6vw 70px}.gp{margin:0 0 42px}.gp h2{font-size:30px;border-bottom:3px solid #e10600;padding-bottom:12px}.gp h2 .date{font-size:14px;color:#686870;font-weight:400;letter-spacing:0;white-space:nowrap}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 5px 22px #00000010}.card img{width:100%;height:210px;object-fit:cover;display:block;background:#ddd}.cards.single .card img{height:auto;aspect-ratio:16/9;object-fit:cover}.card .copy{padding:18px 20px 22px}.card h3{margin:0;font-size:19px}.card p{color:#686870;line-height:1.6}.back{font-size:13px}.foot{color:#888;font-size:12px;margin-top:20px}
   .card img{cursor:zoom-in}.lightbox{position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;background:rgba(8,9,14,.92);padding:30px}.lightbox.open{display:flex}.lightbox figure{position:relative;z-index:21;margin:0;max-width:min(94vw,1500px);max-height:92vh;text-align:center;color:#fff;overflow:visible}.lightbox img{display:block;max-width:94vw;max-height:78vh;width:auto;height:auto;object-fit:contain;margin:auto;border-radius:8px;transform-origin:center center;user-select:none;-webkit-user-select:none;touch-action:none}.lightbox figcaption{margin-top:14px;font-size:15px}.lightbox .counter{color:#bfc0c7;font-size:13px;margin-top:6px}.lightbox button{position:fixed;z-index:30;border:0;background:#ffffff20;color:#fff;width:52px;height:52px;border-radius:50%;font-size:34px;line-height:1;cursor:pointer}.lightbox button:hover{background:#e10600}.lightbox .prev{left:25px}.lightbox .next{right:25px}.lightbox .close{right:25px;top:22px;font-size:28px}.lightbox .hint{position:fixed;z-index:30;bottom:22px;color:#aaa;font-size:12px}@media(max-width:700px){.lightbox{padding:16px}.lightbox .prev{left:10px}.lightbox .next{right:10px}.lightbox button{width:44px;height:44px;font-size:28px}}
+  .cards:not(.single){grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}.card img,.cards.single .card img{height:auto;aspect-ratio:16/9;object-fit:contain;background:#111218}
+  .petronas { position:relative; background:#030d0e }
+  .cards.single .petronas img { aspect-ratio:2/1; object-fit:cover; object-position:50% 44% }
+  .petronas .copy {
+    position:absolute; inset:0 0 auto; padding:clamp(16px,3vw,36px);
+    color:white; pointer-events:none; background:linear-gradient(#0008,transparent);
+  }
+  .petronas h3 { font-size:clamp(17px,2.3vw,30px); line-height:1.15; border-left:4px solid #00d2be; padding-left:.55em }
+  .petronas span { color:#3be3cf }
+  @media(max-width:600px) {
+    .cards.single .petronas img { aspect-ratio:3/2; object-position:50% 39% }
+  }
+  .cards .card img[src*="r18-cadillac-side"] { object-fit:cover }
   </style>
 </head>
 <body>
   <header class="top"><a href="../index.html">← 返回导航</a><h1>2026 特殊涂装</h1></header>
   <main class="wrap">
     <section class="gp"><h2>日本大奖赛 <span class="date">2026年3月29日</span></h2><div class="cards">
-      <article class="card"><img src="26特涂统计.assets/e0e194ae86a55159.jpg" alt="Mercedes 特殊涂装"><div class="copy"><h3>Mercedes · Unleashing the Beast</h3></div></article>
-      <article class="card"><img src="26特涂统计.assets/10-Photos-16x9-837.webp" alt="Haas 特殊涂装"><div class="copy"><h3>Haas · King of the Monsters</h3></div></article>
-      <article class="card"><img src="26特涂统计.assets/HD7ZsX-W8AAWxO-.webp" alt="Racing Bulls 特殊涂装"><div class="copy"><h3>Racing Bulls · Japanese Shodo Calligraphy</h3></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/e0e194ae86a55159.jpg" alt="Mercedes 特殊涂装"><div class="copy"><h3>Mercedes · Unleashing the Beast</h3></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/10-Photos-16x9-837.webp" alt="Haas 特殊涂装"><div class="copy"><h3>Haas · King of the Monsters</h3></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/HD7ZsX-W8AAWxO-.webp" alt="Racing Bulls 特殊涂装"><div class="copy"><h3>Racing Bulls · Japanese Shodo Calligraphy</h3></div></article>
     </div></section>
     <section class="gp"><h2>迈阿密大奖赛 <span class="date">2026年5月3日</span></h2><div class="cards">
-      <article class="card"><img src="26特涂统计.assets/6f6b027b0ec0a963.jpg" alt="Racing Bulls 特殊涂装"><div class="copy"><h3>Racing Bulls · Summer-Sun Yellow</h3></div></article>
-      <article class="card"><img src="26特涂统计.assets/CadillacF1Team_6596_HiRes.webp" alt="Cadillac 特殊涂装"><div class="copy"><h3>Cadillac · Home Race</h3></div></article>
-      <article class="card"><img src="26特涂统计.assets/e97e3f873148f9abc8460c362be0e7c4.jpg" alt="Alpine 特殊涂装"><div class="copy"><h3>Alpine · Mercado Libre</h3><p>该特涂在迈阿密大奖赛（2026年5月3日）和加拿大大奖赛（2026年5月24日）使用。</p></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/6f6b027b0ec0a963.jpg" alt="Racing Bulls 特殊涂装"><div class="copy"><h3>Racing Bulls · Summer-Sun Yellow</h3></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/CadillacF1Team_6596_HiRes.webp" alt="Cadillac 特殊涂装"><div class="copy"><h3>Cadillac · Home Race</h3></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/miami-alpine.webp" alt="Alpine 特殊涂装"><div class="copy"><h3>Alpine · Mercado Libre</h3><p>该特涂在迈阿密大奖赛（2026年5月3日）和加拿大大奖赛（2026年5月24日）使用。</p></div></article>
     </div></section>
     <section class="gp"><h2>摩纳哥大奖赛 <span class="date">2026年6月7日</span></h2><div class="cards">
-      <article class="card"><img src="26特涂统计.assets/16x9 single image - 2026-06-03T095820.669.webp" alt="Aston Martin 特殊涂装"><div class="copy"><h3>Aston Martin · Maaden</h3><p>From the transformation of metals and minerals to high-performance engineering.</p></div></article>
-      <article class="card"><img src="26特涂统计.assets/16x9 single image - 2026-06-01T155806.004.webp" alt="McLaren 特殊涂装"><div class="copy"><h3>McLaren · 1000th F1 Race</h3></div></article>
-      <article class="card"><img src="26特涂统计.assets/instagram_1790687619664.jpg" alt="Audi 特殊涂装"><div class="copy"><h3>Audi · Nuvolari</h3></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/16x9 single image - 2026-06-03T095820.669.webp" alt="Aston Martin 特殊涂装"><div class="copy"><h3>Aston Martin · Maaden</h3><p>From the transformation of metals and minerals to high-performance engineering.</p></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/16x9 single image - 2026-06-01T155806.004.webp" alt="McLaren 特殊涂装"><div class="copy"><h3>McLaren · 1000th F1 Race</h3></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/instagram_1790687619664.jpg" alt="Audi 特殊涂装"><div class="copy"><h3>Audi · Nuvolari</h3></div></article>
     </div></section>
-    <section class="gp"><h2>巴塞罗那-加泰罗尼亚大奖赛 <span class="date">2026年6月14日</span></h2><div class="cards single"><article class="card"><img src="26特涂统计.assets/SI202606100052.webp" alt="Racing Bulls 特殊涂装"><div class="copy"><h3>Racing Bulls · FIFA World Cup</h3></div></article></div></section>
-    <section class="gp"><h2>奥地利大奖赛 <span class="date">2026年6月28日</span></h2><div class="cards single"><article class="card"><img src="26特涂统计.assets/looks-like-cadillac-has-got-rid-of-its-asymmetrical-livery-v0-94ceela9xn9h1.jpg" alt="Cadillac 特殊涂装"><div class="copy"><h3>Cadillac · Symmetrical</h3><p>赛季涂装的变化。</p></div></article></div></section>
+    <section class="gp"><h2>巴塞罗那-加泰罗尼亚大奖赛 <span class="date">2026年6月14日</span></h2><div class="cards single"><article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/SI202606100052.webp" alt="Racing Bulls 特殊涂装"><div class="copy"><h3>Racing Bulls · FIFA World Cup</h3></div></article></div></section>
+    <section class="gp"><h2>奥地利大奖赛 <span class="date">2026年6月28日</span></h2><div class="cards single"><article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/austria-cadillac.jpg" alt="Cadillac 特殊涂装"><div class="copy"><h3>Cadillac · Symmetrical</h3><p>赛季涂装的变化。</p></div></article></div></section>
     <section class="gp"><h2>英国大奖赛 <span class="date">2026年7月5日</span></h2><div class="cards">
-      <article class="card"><img src="26特涂统计.assets/image-20260706204624175.png" alt="Cadillac 特殊涂装"><div class="copy"><h3>Cadillac · Independence Day</h3></div></article>
-      <article class="card"><img src="26特涂统计.assets/image-20260706204438158.png" alt="Williams 特殊涂装"><div class="copy"><h3>Williams · Union Jack-inspired</h3></div></article>
-      <article class="card"><img src="26特涂统计.assets/image-20260706205015682.png" alt="McLaren 特殊涂装"><div class="copy"><h3>McLaren · The McLaren M2B</h3></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/image-20260706204624175.png" alt="Cadillac 特殊涂装"><div class="copy"><h3>Cadillac · Independence Day</h3></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/image-20260706204438158.png" alt="Williams 特殊涂装"><div class="copy"><h3>Williams · Union Jack-inspired</h3></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/silverstone-mclaren.webp" alt="McLaren 特殊涂装"><div class="copy"><h3>McLaren · The McLaren M2B</h3></div></article>
     </div></section>
     <section class="gp"><h2>意大利大奖赛 <span class="date">2026年9月6日</span></h2><div class="cards">
-      <article class="card"><img src="26特涂统计.assets/0848a502ce4766e5d6e16a99f37a6acb.jpg" alt="Ferrari 特殊涂装"><div class="copy"><h3>Ferrari · Inspired by Michael Schumacher</h3></div></article>
-      <article class="card"><img src="26特涂统计.assets/790267930_18627742540010528_3770605281349526834_n.jpg" alt="McLaren 特殊涂装"><div class="copy"><h3>McLaren · OKX</h3><p>该特涂在意大利大奖赛（2026年9月6日）和西班牙大奖赛（2026年9月13日）两站使用。</p></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/monza-ferrari.webp" alt="Ferrari 特殊涂装"><div class="copy"><h3>Ferrari · Inspired by Michael Schumacher</h3></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/monza-mclaren.jpg" alt="McLaren 特殊涂装"><div class="copy"><h3>McLaren · OKX</h3></div></article>
     </div></section>
     <section class="gp"><h2>西班牙大奖赛 <span class="date">2026年9月13日</span></h2><div class="cards single">
-      <article class="card"><img src="26特涂统计.assets/atlassian_1789374955224.jpg" alt="Williams 特殊涂装"><div class="copy"><h3>Williams · Inspired by FW07C</h3></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/madrid-williams.webp" alt="Williams 特殊涂装"><div class="copy"><h3>Williams · Inspired by FW07C</h3></div></article>
     </div></section>
     <section class="gp"><h2>巴林大奖赛 <span class="date">2026年10月4日</span></h2><div class="cards single">
-      <article class="card"><img src="26特涂统计.assets/image-20260930193234163.png" alt="Mercedes 特殊涂装"><div class="copy"><h3>Mercedes · Petronas</h3></div></article>
+      <article class="card petronas"><img loading="lazy" decoding="async" src="26特涂统计.assets/image-20260930193234163.png" alt="Mercedes 特殊涂装"><div class="copy"><h3>Mercedes · <span>PETRONAS</span></h3></div></article>
     </div></section>
-    <div class="foot">图片来自原始专题资料。<a href="../index.html">返回导航</a></div>
+    <section class="gp"><h2>新加坡大奖赛 <span class="date">2026年10月11日</span></h2><div class="cards single">
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/r17-audi.webp" alt="Audi Peranakan"><div class="copy"><h3>Audi · Peranakan</h3><p>浅蓝灰色车身搭配紫色娘惹花砖纹样，图案延伸至尾翼。</p></div></article>
+    </div></section>
+    <section class="gp"><h2>美国大奖赛 <span class="date">2026年10月25日</span></h2><div class="cards">
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/r18-haas-godzilla.webp" alt="Haas Godzilla Minus Zero"><div class="copy"><h3>Haas · Godzilla Minus Zero</h3><p>冰蓝色车身搭配哥斯拉图案，与铃鹿站的红黑配色呼应。</p></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/r18-ferrari.webp" alt="Ferrari Blueprint"><div class="copy"><h3>Ferrari · Blueprint</h3><p>将赛车工程图纸的线条融入红色车身。</p></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/r18-mercedes.webp" alt="Mercedes Austin Blue"><div class="copy"><h3>Mercedes · Austin Blue</h3><p>蓝色取代了 W17 车身原有的银色区域。</p></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/r18-cadillac-side.webp" alt="Cadillac Western Embroidery"><div class="copy"><h3>Cadillac · Western Embroidery</h3><p>白色细纹取材自美国西部衬衫和马鞍的刺绣。</p></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/r18-aston-martin-cognizant.webp" alt="Aston Martin Cognizant"><div class="copy"><h3>Aston Martin · Cognizant</h3><p>以蓝色点缀赛车绿，纪念与 Cognizant 合作五周年。</p></div></article>
+    </div></section>
+    <section class="gp"><h2>墨西哥城大奖赛 <span class="date">2026年11月1日</span></h2><div class="cards single">
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/r19-mclaren.jpg" alt="McLaren VELO – Livery of Dreams"><div class="copy"><h3>McLaren · VELO – Livery of Dreams</h3><p>把车迷的赛车梦想画成贴纸，融入车身两侧。</p></div></article>
+    </div></section>
+    <section class="gp"><h2>圣保罗大奖赛 <span class="date">2026年11月8日</span></h2><div class="cards single">
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/r20-audi.webp" alt="Audi Green and Gold"><div class="copy"><h3>Audi · Green and Gold</h3><p>在博托莱托的主场采用巴西绿金配色，纹样取自圣保罗的人行道。</p></div></article>
+    </div></section>
+    <section class="gp"><h2>拉斯维加斯大奖赛 <span class="date">2026年11月21日</span></h2><div class="cards">
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/r21-williams.webp" alt="Williams Blue Chrome"><div class="copy"><h3>Williams · Blue Chrome</h3><p>镜面蓝色车身搭配彩色细线。</p></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/r21-cadillac.webp" alt="Cadillac Circuit Lines"><div class="copy"><h3>Cadillac · Circuit Lines</h3><p>彩色电路线条从黑白车身下显露出来。</p></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/r21-aston-martin.webp" alt="Aston Martin Airflow"><div class="copy"><h3>Aston Martin · Airflow</h3><p>用黑白曲线呈现气流掠过车身的轨迹。</p></div></article>
+      <article class="card"><img loading="lazy" decoding="async" src="26特涂统计.assets/r21-alpine.jpg" alt="Alpine BWT Pink Sidepods"><div class="copy"><h3>Alpine · BWT Pink Sidepods</h3><p>粉色侧箱在拉斯维加斯、卡塔尔和阿布扎比收官三站使用。</p></div></article>
+    </div></section>
+    <div class="foot"><a href="../index.html">返回导航</a></div>
   </main>
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片预览">
     <button class="close" id="closeLightbox" aria-label="关闭">×</button>

@@ -5,21 +5,90 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>F1 Archive</title>
   <style>
-    :root{font-family:Arial,"Microsoft YaHei",sans-serif;color:#171821;background:#f4f2f0}
-    *{box-sizing:border-box}body{margin:0}.hero{background:#15161d;color:#fff;padding:56px 7vw 48px}.brand{font-size:clamp(42px,8vw,92px);font-weight:900;font-style:italic;letter-spacing:-.08em}.hero p{max-width:720px;color:#b9bac0;font-size:16px;line-height:1.7;margin:18px 0 0}.wrap{max-width:1180px;margin:auto;padding:42px 7vw 70px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}.card{display:block;background:#fff;border-radius:18px;padding:26px;color:inherit;text-decoration:none;box-shadow:0 6px 24px #0000000b;border:1px solid #ebe8e6;transition:.18s}.card:hover{transform:translateY(-3px);box-shadow:0 10px 30px #00000018}.tag{display:inline-block;color:#e10600;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}.card h2{margin:0 0 10px;font-size:24px}.card p{color:#686870;line-height:1.6;margin:0}.external{margin-top:38px}.external h2{font-size:20px;margin-bottom:16px}.footer{color:#85858c;font-size:12px;margin-top:38px}
+    * { box-sizing: border-box }
+    body { margin:0; font-family:Arial,"Microsoft YaHei",sans-serif; color:#171821; background:#f5f5f6 }
+    .wrap { width:min(1120px,90%); margin:auto }
+    .hero { background:#15161d; color:white; overflow:hidden }
+    .hero .wrap { padding:clamp(32px,4vw,56px) 0; position:relative }
+    .hero .wrap::after {
+      content:""; position:absolute; inset:0 -10% 0 45%;
+      background:repeating-conic-gradient(#ffffff19 0 25%,transparent 0 50%) 0 50% / 80px 80px;
+      transform:skewX(-22deg);
+      mask-image:linear-gradient(90deg,transparent,black 75%,transparent);
+    }
+    h1 { margin:0; font:italic 900 clamp(36px,6.5vw,82px)/1 "Arial Black",Arial,sans-serif; letter-spacing:-.065em }
+    h1 span { color:#ff342a }
+    p { margin:10px 0 0; line-height:1.65; color:#606371; font-size:15px }
+    .hero p { color:#c7c8d0; letter-spacing:.08em }
+    .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; padding:32px 0 60px }
+    .card {
+      position:relative; background:white; color:inherit; text-decoration:none;
+      border:1px solid #e3e3e8; border-radius:14px; padding:26px 30px;
+      transition:border-color .18s,box-shadow .18s;
+    }
+    .card:hover,.card:focus-visible { border-color:#ed3428; box-shadow:0 6px 20px #1718210d }
+    .card::after { content:"→"; position:absolute; top:20px; right:26px; font:24px/1 Arial,sans-serif }
+    .card[href^="https"]::after { content:"↗" }
+    .card:hover::after,.card:focus-visible::after { color:#d3160d }
+    .tag { color:#c61710; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.12em }
+    h2 { margin:14px 0 0; font-size:24px }
+    .results { grid-column:1 / -1; padding-block:32px }
+    .results h2 { font-size:30px }
+    .results svg { position:absolute; right:9%; top:10%; height:80%; width:36% }
+    @media (max-width:860px) {
+      .card { padding:22px }
+      .results svg { display:none }
+      .card::after { right:20px; top:18px }
+    }
+    @media (max-width:700px) {
+      .grid { grid-template-columns:1fr; gap:12px; padding:20px 0 36px }
+      h2,.results h2 { font-size:21px; margin-top:10px }
+      p { font-size:14px; margin-top:6px }
+      .hero .wrap::after { left:65%; background-size:44px 44px }
+    }
   </style>
 </head>
 <body>
-  <header class="hero"><div class="brand">FORMULA 1</div><p>个人 F1 数据与专题静态站点。选择下面的页面进入对应内容。</p></header>
-  <main class="wrap">
-    <div class="grid">
-      <a class="card" href="f1_results_scraper/index.html"><span class="tag">F1 Results Archive</span><h2>F1 历年结果数据</h2><p>1950 年至今的比赛、车手、车队和 Awards 表格。</p></a>
-      <a class="card" href="26_special_livery/index.html"><span class="tag">2026 Special Livery</span><h2>2026 特殊涂装</h2><p>按大奖赛整理的 2026 赛季特殊涂装记录与图片。</p></a>
-      
-      <a class="card" href="https://stdquantum.github.io/sparkmodel-monitor/"><span class="tag">Model Monitoring</span><h2>车模商店监控</h2><p>监控车模商品变化并生成静态目录。</p></a>
-      <a class="card" href="https://stdquantum.github.io/raceland_newsletter/"><span class="tag">Weekly Archive</span><h2>Raceland 周报</h2><p>按周整理 Raceland 图片周报并提供文字搜索。</p></a>
-      <a class="card" href="25_special_livery/index.html"><span class="tag">2025 Special Livery</span><h2>2025 特殊涂装</h2><p>按大奖赛整理的 2025 赛季特殊涂装记录、高清图片。</p></a>
+  <header class="hero">
+    <div class="wrap">
+      <h1>FORMULA <span>1</span></h1>
+      <p>赛事数据 · 特殊涂装 · 车模资讯</p>
     </div>
+  </header>
+  <main class="wrap grid">
+    <a class="card results" href="f1_results_scraper/index.html">
+      <span class="tag">F1 Results Archive</span>
+      <h2>F1 历年赛果</h2>
+      <p>查询 1950 年至今的比赛结果、车手与车队排名及奖项。</p>
+      <svg aria-hidden="true" viewBox="0 0 400 150" fill="none" stroke-linejoin="round">
+        <defs>
+          <path id="track" d="M32 104 L226 14 Q242 7 252 19 L266 36 Q272 44 283 40 L360 17 C382 10 392 33 373 46 L290 101 Q277 110 265 103 L223 79 Q211 72 201 83 L160 126 Q147 140 130 132 L114 124 Q103 118 90 122 L42 136 C19 142 11 114 32 104 Z"/>
+        </defs>
+        <use href="#track" stroke="#eff0f3" stroke-width="18"/>
+        <use href="#track" stroke="#cacdd5" stroke-width="4"/>
+        <use href="#track" stroke="#ed261c" stroke-width="5" stroke-dasharray="258 1000"/>
+      </svg>
+    </a>
+    <a class="card" href="26_special_livery/index.html">
+      <span class="tag">Special Livery / 2026</span>
+      <h2>2026 特殊涂装</h2>
+      <p>按大奖赛浏览 2026 赛季各车队的特殊涂装与图片。</p>
+    </a>
+    <a class="card" href="25_special_livery/index.html">
+      <span class="tag">Special Livery / 2025</span>
+      <h2>2025 特殊涂装</h2>
+      <p>按大奖赛回顾 2025 赛季的特殊涂装与高清图片。</p>
+    </a>
+    <a class="card" href="https://stdquantum.github.io/sparkmodel-monitor/">
+      <span class="tag">Model Monitoring</span>
+      <h2>车模商店监控</h2>
+      <p>浏览车模商品目录，追踪商品变化。</p>
+    </a>
+    <a class="card" href="https://stdquantum.github.io/raceland_newsletter/">
+      <span class="tag">Weekly Archive</span>
+      <h2>Raceland 周报</h2>
+      <p>按周浏览图片周报，或用关键词搜索往期内容。</p>
+    </a>
   </main>
 </body>
 </html>
